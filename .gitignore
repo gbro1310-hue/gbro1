@@ -45,3 +45,8 @@ curfew/voice.wav
 curfew/voice/voice_raw.mp3
 curfew/*.mp4
 curfew/fonts/*.woff2
+curfew-flat/out/
+curfew-flat/voice.wav
+curfew-flat/voice/voice_raw.mp3
+curfew-flat/*.mp4
+curfew-flat/fonts/*.woff2

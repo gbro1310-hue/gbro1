@@ -1,0 +1,158 @@
+[
+{
+"t": 0.9,
+"e": 2.741,
+"sub": "London, the late twelve hundreds.",
+"out": 2.715
+},
+{
+"t": 2.665,
+"e": 4.587,
+"sub": "A bell is ringing at St Martin's,",
+"out": 4.584
+},
+{
+"t": 4.534,
+"e": 7.223,
+"sub": "and when it stops, the street stops being yours.",
+"out": 7.823
+},
+{
+"t": 7.866,
+"e": 9.266,
+"sub": "That bell is the curfew.",
+"out": 9.24
+},
+{
+"t": 9.19,
+"e": 11.971,
+"sub": "The word comes from the French for \"cover the fire.\"",
+"out": 12.571
+},
+{
+"t": 12.614,
+"e": 15.164,
+"sub": "So you rake the ashes over the embers.",
+"out": 15.184
+},
+{
+"t": 15.134,
+"e": 16.313,
+"sub": "No flame tonight.",
+"out": 16.287
+},
+{
+"t": 16.237,
+"e": 17.962,
+"sub": "In a city built of timber,",
+"out": 17.97
+},
+{
+"t": 17.92,
+"e": 21.213,
+"sub": "one open fire after dark is how a whole street",
+"out": 21.232
+},
+{
+"t": 21.182,
+"e": 21.898,
+"sub": "burns.",
+"out": 22.498
+},
+{
+"t": 22.541,
+"e": 24.429,
+"sub": "The tavern bolts its door.",
+"out": 24.425
+},
+{
+"t": 24.375,
+"e": 27.146,
+"sub": "A taverner who keeps it open after the bell is",
+"out": 27.177
+},
+{
+"t": 27.127,
+"e": 28.539,
+"sub": "fined half a mark.",
+"out": 29.139
+},
+{
+"t": 29.189,
+"e": 30.891,
+"sub": "The city gates shut.",
+"out": 31.181
+},
+{
+"t": 31.131,
+"e": 32.508,
+"sub": "Nobody comes in.",
+"out": 32.798
+},
+{
+"t": 32.748,
+"e": 34.277,
+"sub": "Nobody goes out.",
+"out": 34.877
+},
+{
+"t": 34.896,
+"e": 36.831,
+"sub": "And if you are found in the street now,",
+"out": 36.966
+},
+{
+"t": 36.916,
+"e": 39.678,
+"sub": "with no good reason, the watch takes you.",
+"out": 39.976
+},
+{
+"t": 39.926,
+"e": 42.058,
+"sub": "They lock you in the Tun on Cornhill,",
+"out": 42.228
+},
+{
+"t": 42.178,
+"e": 44.508,
+"sub": "a prison built for people like you.",
+"out": 44.798
+},
+{
+"t": 44.748,
+"e": 45.893,
+"sub": "Night walkers.",
+"out": 46.493
+},
+{
+"t": 46.543,
+"e": 47.781,
+"sub": "So you stay in.",
+"out": 48.067
+},
+{
+"t": 48.017,
+"e": 49.487,
+"sub": "You listen to the dark.",
+"out": 50.087
+},
+{
+"t": 50.107,
+"e": 52.854,
+"sub": "That is what an ordinary life is.",
+"out": 53.144
+},
+{
+"t": 53.094,
+"e": 54.018,
+"sub": "Not small.",
+"out": 54.258
+},
+{
+"t": 54.208,
+"e": 56.781,
+"sub": "Just finished, every night, when the bell says so.",
+"out": 57.381
+}
+]
