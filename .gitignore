@@ -40,3 +40,8 @@ loaf/voice.wav
 loaf/voice/voice_raw.mp3
 loaf/*.mp4
 loaf/fonts/*.woff2
+curfew/out/
+curfew/voice.wav
+curfew/voice/voice_raw.mp3
+curfew/*.mp4
+curfew/fonts/*.woff2
