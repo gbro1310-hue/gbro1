@@ -1,5 +1,5 @@
 // Flat 2D toolkit for Ordinary Lives Shorts (the channel's look). Shared by every flat project; copy it with the project.
-export const W = 1080, H = 1920, cv = document.getElementById('c'), g = cv.getContext('2d');
+export const cv = document.getElementById('c'), W = cv.width, H = cv.height, g = cv.getContext('2d');
 // —— helpers ——
 export const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 export const seg = (t, a, b) => clamp((t - a) / (b - a));
@@ -100,20 +100,20 @@ export function buildChunks() {
 }
 export function captions(t) {
   const ch = CHUNKS.find(c => t >= c.a && t < c.b); if (!ch) return;
-  g.save(); g.font = F.cap(70); g.textBaseline = 'middle'; g.textAlign = 'left';
+  g.save(); g.font = F.cap(H > W ? 70 : 62); g.textBaseline = 'middle'; g.textAlign = 'left';
   const txt = ch.words.map(w => w.w.toLowerCase());
   const sp = g.measureText(' ').width, ws = txt.map(s => g.measureText(s).width);
   // wrap into lines of ≤ 900 px
-  const lines = [[]]; let lw = 0; ws.forEach((w, i) => { if (lw + w > 900 && lines[lines.length - 1].length) { lines.push([]); lw = 0; } lines[lines.length - 1].push(i); lw += w + sp; });
+  const lines = [[]]; let lw = 0; ws.forEach((w, i) => { if (lw + w > (W > H ? 1500 : 900) && lines[lines.length - 1].length) { lines.push([]); lw = 0; } lines[lines.length - 1].push(i); lw += w + sp; });
   const pop = 1 + .06 * (1 - ss(seg(t, ch.a, ch.a + .15)));
   lines.forEach((L, li) => {
-    const tot = L.reduce((s, i) => s + ws[i], 0) + sp * (L.length - 1); let x = W / 2 - tot / 2; const y = 1560 + (li - (lines.length - 1) / 2) * 92;
+    const tot = L.reduce((s, i) => s + ws[i], 0) + sp * (L.length - 1); let x = W / 2 - tot / 2; const y = (H > W ? 1560 : 935) + (li - (lines.length - 1) / 2) * (H > W ? 92 : 80);
     L.forEach(i => { const w = ch.words[i], on = t >= w.a - .03; g.save(); g.translate(x + ws[i] / 2, y); g.scale(pop, pop); strokeText(txt[i], -ws[i] / 2, 0, on && t < w.b + .25 ? C.gold : '#ffffff', 14); g.restore(); x += ws[i] + sp; });
   });
   g.restore();
 }
 // headline: a hook line at the top, uppercase, white + gold, with a rule under it
-export function headline(t, a, b, l1, l2, y = 300) {
+export function headline(t, a, b, l1, l2, y = H > W ? 300 : 120) {
   const k = ss(seg(t, a, a + .3)) * (1 - ss(seg(t, b - .3, b))); if (k <= 0) return;
   g.save(); g.globalAlpha = k; g.textAlign = 'center'; g.textBaseline = 'middle'; const dy = (1 - eob(seg(t, a, a + .4))) * 30;
   g.font = F.cap(78); strokeText(l1, W / 2, y + dy, '#ffffff', 14);
@@ -133,11 +133,12 @@ export function label(t, at, text, x, y, size = 46) { const k = ss(seg(t, at, at
 export function title(t, at, dur, l1, big, sub, bigSize = 150) {
   const a = ss(seg(t, at, at + 1.0)), out = 1 - ss(seg(t, dur - .9, dur - .3)); if (a * out <= 0) return;
   g.save(); g.globalAlpha = a * out; g.textAlign = 'center'; g.textBaseline = 'middle';
-  if (l1) { g.font = F.cap(64); strokeText(l1, W / 2, 330, '#ffffff', 14); }
-  g.font = F.cap(bigSize); strokeText(big, W / 2, 460, C.gold, 18);
-  rect(W / 2 - 300, 560, 600, 5, C.gold);
-  const b = ss(seg(t, at + .8, at + 1.6)); g.globalAlpha = b * out; g.font = F.it(56); strokeText(sub, W / 2, 630, C.cream, 8);
-  g.font = F.cin5(30); strokeText('ONE ORDINARY LIFE AT A TIME', W / 2, 700, C.gold, 7);
+  const oy = H > W ? 0 : -60;
+  if (l1) { g.font = F.cap(64); strokeText(l1, W / 2, 330 + oy, '#ffffff', 14); }
+  g.font = F.cap(bigSize); strokeText(big, W / 2, 460 + oy, C.gold, 18);
+  rect(W / 2 - 300, 560 + oy, 600, 5, C.gold);
+  const b = ss(seg(t, at + .8, at + 1.6)); g.globalAlpha = b * out; g.font = F.it(56); strokeText(sub, W / 2, 630 + oy, C.cream, 8);
+  g.font = F.cin5(30); strokeText('ONE ORDINARY LIFE AT A TIME', W / 2, 700 + oy, C.gold, 7);
   g.restore();
 }
 export function dips(t, cuts, dur) {
