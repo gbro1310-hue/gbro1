@@ -1,0 +1,158 @@
+[
+{
+"t": 0.9,
+"e": 2.579,
+"sub": "Rome, the first century.",
+"out": 2.552
+},
+{
+"t": 2.502,
+"e": 5.83,
+"sub": "You are a legionary, and tomorrow the legion marches.",
+"out": 6.43
+},
+{
+"t": 6.508,
+"e": 8.094,
+"sub": "Not with wagons.",
+"out": 8.218
+},
+{
+"t": 8.168,
+"e": 9.046,
+"sub": "With you.",
+"out": 9.646
+},
+{
+"t": 9.712,
+"e": 11.054,
+"sub": "Here is what you carry.",
+"out": 11.294
+},
+{
+"t": 11.244,
+"e": 12.157,
+"sub": "A saw.",
+"out": 12.246
+},
+{
+"t": 12.196,
+"e": 13.167,
+"sub": "A basket.",
+"out": 13.291
+},
+{
+"t": 13.241,
+"e": 15.164,
+"sub": "A pick, and an axe.",
+"out": 15.323
+},
+{
+"t": 15.273,
+"e": 17.416,
+"sub": "A leather strap, a sickle,",
+"out": 17.541
+},
+{
+"t": 17.491,
+"e": 18.566,
+"sub": "and a chain.",
+"out": 18.841
+},
+{
+"t": 18.791,
+"e": 22.397,
+"sub": "That is the list Josephus wrote down after watching Roman",
+"out": 22.416
+},
+{
+"t": 22.366,
+"e": 23.894,
+"sub": "soldiers on the march.",
+"out": 24.494
+},
+{
+"t": 24.491,
+"e": 26.507,
+"sub": "Then three days of food.",
+"out": 26.724
+},
+{
+"t": 26.674,
+"e": 28.527,
+"sub": "Then your armour, your shield,",
+"out": 28.5
+},
+{
+"t": 28.45,
+"e": 30.338,
+"sub": "your javelin, your sword.",
+"out": 30.938
+},
+{
+"t": 30.969,
+"e": 33.403,
+"sub": "People called you Marius's mules.",
+"out": 33.667
+},
+{
+"t": 33.617,
+"e": 35.145,
+"sub": "It was not a compliment.",
+"out": 35.745
+},
+{
+"t": 35.776,
+"e": 37.351,
+"sub": "And at the end of the march,",
+"out": 37.428
+},
+{
+"t": 37.378,
+"e": 38.767,
+"sub": "you do not rest.",
+"out": 39.077
+},
+{
+"t": 39.027,
+"e": 40.044,
+"sub": "You dig.",
+"out": 40.238
+},
+{
+"t": 40.188,
+"e": 43.771,
+"sub": "A ditch, a wall, a whole camp.",
+"out": 44.011
+},
+{
+"t": 43.961,
+"e": 45.675,
+"sub": "Every single night.",
+"out": 46.275
+},
+{
+"t": 46.318,
+"e": 48.659,
+"sub": "That is what an ordinary life is.",
+"out": 48.992
+},
+{
+"t": 48.942,
+"e": 49.994,
+"sub": "Not small.",
+"out": 50.284
+},
+{
+"t": 50.234,
+"e": 52.865,
+"sub": "Just carried, on your own back,",
+"out": 53.015
+},
+{
+"t": 52.965,
+"e": 54.922,
+"sub": "twenty miles at a time.",
+"out": 55.522
+}
+]

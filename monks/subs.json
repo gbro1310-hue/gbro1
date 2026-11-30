@@ -1,0 +1,134 @@
+[
+{
+"t": 0.9,
+"e": 3.194,
+"sub": "An abbey in Burgundy, the year ten eighty.",
+"out": 3.191
+},
+{
+"t": 3.141,
+"e": 5.47,
+"sub": "Dinner is served, and nobody says a word.",
+"out": 6.07
+},
+{
+"t": 6.12,
+"e": 7.369,
+"sub": "Not because they're angry.",
+"out": 7.342
+},
+{
+"t": 7.292,
+"e": 9.865,
+"sub": "Because the rule says silence at the table.",
+"out": 10.465
+},
+{
+"t": 10.555,
+"e": 12.257,
+"sub": "So you talk with your hands.",
+"out": 12.59
+},
+{
+"t": 12.54,
+"e": 14.73,
+"sub": "These monks wrote their signs down.",
+"out": 15.063
+},
+{
+"t": 15.013,
+"e": 16.553,
+"sub": "More than a hundred of them.",
+"out": 17.153
+},
+{
+"t": 17.203,
+"e": 18.139,
+"sub": "Want bread?",
+"out": 18.429
+},
+{
+"t": 18.379,
+"e": 20.499,
+"sub": "Make a circle with your thumbs and fingers.",
+"out": 20.786
+},
+{
+"t": 20.736,
+"e": 21.509,
+"sub": "Fish?",
+"out": 21.715
+},
+{
+"t": 21.665,
+"e": 23.797,
+"sub": "Move your hand like a tail in water.",
+"out": 24.087
+},
+{
+"t": 24.037,
+"e": 24.729,
+"sub": "Milk?",
+"out": 25.019
+},
+{
+"t": 24.969,
+"e": 27.008,
+"sub": "Put your little finger to your lips,",
+"out": 27.144
+},
+{
+"t": 27.094,
+"e": 28.146,
+"sub": "like a baby.",
+"out": 28.746
+},
+{
+"t": 28.8,
+"e": 31.037,
+"sub": "One brother reads aloud while you eat.",
+"out": 31.173
+},
+{
+"t": 31.123,
+"e": 33.638,
+"sub": "Everyone else listens, and signs.",
+"out": 34.238
+},
+{
+"t": 34.304,
+"e": 36.563,
+"sub": "A whole meal, every day,",
+"out": 36.56
+},
+{
+"t": 36.51,
+"e": 38.212,
+"sub": "in a room full of people.",
+"out": 38.545
+},
+{
+"t": 38.495,
+"e": 39.582,
+"sub": "Not a sound.",
+"out": 40.182
+},
+{
+"t": 40.232,
+"e": 42.839,
+"sub": "That is what an ordinary life is.",
+"out": 43.172
+},
+{
+"t": 43.122,
+"e": 44.209,
+"sub": "Not small.",
+"out": 44.499
+},
+{
+"t": 44.449,
+"e": 46.967,
+"sub": "Just quiet, on purpose.",
+"out": 47.567
+}
+]

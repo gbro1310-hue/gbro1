@@ -1,0 +1,4 @@
+[0:a]atrim=0.000:49.164,asetpts=PTS-STARTPTS,afade=t=in:d=0.01,afade=t=out:st=49.154:d=0.01[s0];
+[0:a]atrim=49.346:52.147,asetpts=PTS-STARTPTS,afade=t=in:d=0.01,afade=t=out:st=2.791:d=0.01[s1];
+[0:a]atrim=52.238:54.695,asetpts=PTS-STARTPTS,afade=t=in:d=0.01,afade=t=out:st=2.447:d=0.01[s2];
+[s0][s1][s2]concat=n=3:v=0:a=1[o]

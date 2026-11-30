@@ -1,0 +1,140 @@
+[
+{
+"t": 0.9,
+"e": 2.463,
+"sub": "Ostia, the port of Rome.",
+"out": 2.436
+},
+{
+"t": 2.386,
+"e": 4.518,
+"sub": "You need the toilet, so you go to the public",
+"out": 4.549
+},
+{
+"t": 4.499,
+"e": 4.855,
+"sub": "one.",
+"out": 5.455
+},
+{
+"t": 5.532,
+"e": 6.817,
+"sub": "It has twenty seats.",
+"out": 6.79
+},
+{
+"t": 6.74,
+"e": 7.885,
+"sub": "Side by side.",
+"out": 7.939
+},
+{
+"t": 7.889,
+"e": 9.313,
+"sub": "No walls between them.",
+"out": 9.913
+},
+{
+"t": 9.979,
+"e": 11.96,
+"sub": "You sit down next to a stranger,",
+"out": 11.956
+},
+{
+"t": 11.906,
+"e": 12.854,
+"sub": "and you chat.",
+"out": 12.827
+},
+{
+"t": 12.777,
+"e": 13.817,
+"sub": "This is normal.",
+"out": 14.417
+},
+{
+"t": 14.467,
+"e": 16.843,
+"sub": "Under the seats, water runs all day,",
+"out": 16.851
+},
+{
+"t": 16.801,
+"e": 19.13,
+"sub": "carrying everything away to the sewer.",
+"out": 19.103
+},
+{
+"t": 19.053,
+"e": 21.603,
+"sub": "In front of your feet runs a smaller channel of",
+"out": 21.622
+},
+{
+"t": 21.572,
+"e": 22.415,
+"sub": "clean water.",
+"out": 23.015
+},
+{
+"t": 23.058,
+"e": 25.91,
+"sub": "And in that channel, a stick with a sponge on",
+"out": 25.906
+},
+{
+"t": 25.856,
+"e": 26.514,
+"sub": "the end.",
+"out": 26.522
+},
+{
+"t": 26.472,
+"e": 29.393,
+"sub": "Most historians think that is the toilet paper.",
+"out": 29.366
+},
+{
+"t": 29.316,
+"e": 30.67,
+"sub": "And it is shared.",
+"out": 31.27
+},
+{
+"t": 31.313,
+"e": 32.365,
+"sub": "You rinse it.",
+"out": 32.396
+},
+{
+"t": 32.346,
+"e": 33.595,
+"sub": "You put it back.",
+"out": 33.592
+},
+{
+"t": 33.542,
+"e": 35.395,
+"sub": "The next man uses it.",
+"out": 35.995
+},
+{
+"t": 36.038,
+"e": 38.599,
+"sub": "That is what an ordinary life is.",
+"out": 38.596
+},
+{
+"t": 38.546,
+"e": 39.505,
+"sub": "Not small.",
+"out": 39.664
+},
+{
+"t": 39.614,
+"e": 41.734,
+"sub": "Just very, very public.",
+"out": 42.334
+}
+]
