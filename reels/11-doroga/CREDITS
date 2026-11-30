@@ -1,0 +1,8 @@
+«Дорога по-бишкекски» — credits and licences
+
+Style & tooling: Lemo-Opuscar, style "16-bit Pixel RPG" — https://github.com/lemomo-ai/lemo-opuscar (render tools: MIT, © SecondFirst Pty Ltd t/a LemoLab).
+Palette: ENDESGA 32 by ENDESGA (free palette, lospec.com/palette-list/endesga-32).
+Fonts: Press Start 2P (CodeMan38) and Pixelify Sans (Stefie Justprince), SIL Open Font License 1.1.
+Voices: ElevenLabs Text-to-Speech, model eleven_multilingual_v2 — Lev Lavrin (narrator), Guldana (эже), Nik (таксист), Mark Rubins (байке), Kari (подруга); used under the account's ElevenLabs terms.
+Music & sound effects: original chiptune and UI sounds synthesized in code for this film (music.py).
+Pixel art, sprites, portraits and the map: drawn in code for this film (game.js).
