@@ -90,3 +90,8 @@ tomb-day/voice.wav
 tomb-day/voice/voice_raw.mp3
 tomb-day/*.mp4
 tomb-day/fonts/*.woff2
+bridge/out/
+bridge/voice.wav
+bridge/voice/voice_raw.mp3
+bridge/*.mp4
+bridge/fonts/*.woff2

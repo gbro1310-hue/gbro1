@@ -1,0 +1,87 @@
+1
+00:00:00,900 --> 00:00:02,900
+London, the thirteen-fifties.
+
+2
+00:00:02,850 --> 00:00:04,236
+You live on a bridge.
+
+3
+00:00:04,186 --> 00:00:05,083
+Not near it.
+
+4
+00:00:05,033 --> 00:00:06,163
+On it.
+
+5
+00:00:06,206 --> 00:00:08,566
+London Bridge is a street over the Thames.
+
+6
+00:00:08,516 --> 00:00:11,260
+Shops on both sides, more than a hundred and thirty
+
+7
+00:00:11,210 --> 00:00:13,291
+of them, and houses stacked on top,
+
+8
+00:00:13,241 --> 00:00:15,335
+hanging out over the water.
+
+9
+00:00:15,378 --> 00:00:18,586
+The road between them is so narrow that two carts
+
+10
+00:00:18,536 --> 00:00:19,909
+can barely pass.
+
+11
+00:00:19,859 --> 00:00:23,322
+Your neighbour's window is close enough to shake hands.
+
+12
+00:00:23,400 --> 00:00:25,865
+Under your floor, the river roars.
+
+13
+00:00:25,815 --> 00:00:29,128
+The arches are so narrow that the tide pours through
+
+14
+00:00:29,078 --> 00:00:30,567
+them like a waterfall.
+
+15
+00:00:30,517 --> 00:00:34,189
+Boatmen who try to shoot through sometimes drown.
+
+16
+00:00:34,256 --> 00:00:36,326
+And on the gate at the south end,
+
+17
+00:00:36,276 --> 00:00:38,984
+on spikes, are the heads of traitors.
+
+18
+00:00:38,934 --> 00:00:41,422
+Your children walk past them on the way to buy
+
+19
+00:00:41,372 --> 00:00:42,653
+bread.
+
+20
+00:00:42,703 --> 00:00:45,377
+That is what an ordinary life is.
+
+21
+00:00:45,327 --> 00:00:46,526
+Not small.
+
+22
+00:00:46,476 --> 00:00:50,206
+Just lived, every day, over the water.

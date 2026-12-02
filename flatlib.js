@@ -162,3 +162,9 @@ export async function boot({ DUR, SHOTS, SCENES, overlay, capEnd = 999 }) {
   };
   window.READY = true;
 }
+// text only (for 3D projects that draw the picture themselves): fonts, words → caption chunks
+export async function prepText() {
+  await Promise.all(['700 40px "Libre Baskerville"', '700 40px Cinzel', '500 40px Cinzel', 'italic 500 40px "Cormorant Garamond"'].map(f => document.fonts.load(f)));
+  WORDS.push(...await (await fetch('words.json')).json());
+  CHUNKS.push(...buildChunks());
+}
