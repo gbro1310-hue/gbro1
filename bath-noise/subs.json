@@ -1,0 +1,146 @@
+[
+{
+"t": 0.9,
+"e": 2.463,
+"sub": "Rome, the first century.",
+"out": 2.436
+},
+{
+"t": 2.386,
+"e": 4.715,
+"sub": "You rent a room above a public bathhouse.",
+"out": 4.723
+},
+{
+"t": 4.673,
+"e": 7.049,
+"sub": "Cheap, central, and very loud.",
+"out": 7.649
+},
+{
+"t": 7.738,
+"e": 8.616,
+"sub": "How loud?",
+"out": 8.613
+},
+{
+"t": 8.563,
+"e": 11.925,
+"sub": "A Roman writer, Seneca, lived in exactly this spot,",
+"out": 11.898
+},
+{
+"t": 11.848,
+"e": 13.411,
+"sub": "and he wrote it all down.",
+"out": 14.011
+},
+{
+"t": 14.054,
+"e": 15.686,
+"sub": "The men lifting lead weights,",
+"out": 15.694
+},
+{
+"t": 15.644,
+"e": 18.519,
+"sub": "grunting, and letting their breath out in hisses.",
+"out": 19.119
+},
+{
+"t": 19.209,
+"e": 22.072,
+"sub": "Someone getting a massage, and the slap of hands on",
+"out": 22.08
+},
+{
+"t": 22.03,
+"e": 23.001,
+"sub": "his shoulders.",
+"out": 23.601
+},
+{
+"t": 23.679,
+"e": 26.983,
+"sub": "A man who loves the sound of his own voice,",
+"out": 27.142
+},
+{
+"t": 27.092,
+"e": 28.608,
+"sub": "singing in the bath.",
+"out": 29.208
+},
+{
+"t": 29.275,
+"e": 32.661,
+"sub": "Someone jumping into the pool with a huge splash.",
+"out": 33.261
+},
+{
+"t": 33.327,
+"e": 36.271,
+"sub": "And the hair plucker, shrieking to get customers,",
+"out": 36.233
+},
+{
+"t": 36.183,
+"e": 39.046,
+"sub": "and silent only when he's making someone else shriek.",
+"out": 39.646
+},
+{
+"t": 39.631,
+"e": 40.834,
+"sub": "Then the sellers.",
+"out": 40.981
+},
+{
+"t": 40.931,
+"e": 41.774,
+"sub": "Drinks.",
+"out": 41.945
+},
+{
+"t": 41.895,
+"e": 43.005,
+"sub": "Sausages.",
+"out": 43.152
+},
+{
+"t": 43.102,
+"e": 44.073,
+"sub": "Pastries.",
+"out": 44.221
+},
+{
+"t": 44.171,
+"e": 46.059,
+"sub": "Each one with his own cry.",
+"out": 46.659
+},
+{
+"t": 46.709,
+"e": 48.828,
+"sub": "Seneca said he was getting used to it.",
+"out": 49.428
+},
+{
+"t": 49.478,
+"e": 51.934,
+"sub": "That is what an ordinary life is.",
+"out": 52.268
+},
+{
+"t": 52.218,
+"e": 53.246,
+"sub": "Not small.",
+"out": 53.44
+},
+{
+"t": 53.39,
+"e": 55.499,
+"sub": "Just very, very noisy.",
+"out": 56.099
+}
+]

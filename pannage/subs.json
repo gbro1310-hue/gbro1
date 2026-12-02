@@ -1,0 +1,140 @@
+[
+{
+"t": 0.9,
+"e": 2.3,
+"sub": "England, the twelve hundreds.",
+"out": 2.274
+},
+{
+"t": 2.224,
+"e": 4.251,
+"sub": "It is autumn, and your pig is going to the",
+"out": 4.224
+},
+{
+"t": 4.174,
+"e": 4.773,
+"sub": "woods.",
+"out": 5.373
+},
+{
+"t": 5.416,
+"e": 6.793,
+"sub": "Not to run away.",
+"out": 6.767
+},
+{
+"t": 6.717,
+"e": 7.664,
+"sub": "To eat.",
+"out": 8.264
+},
+{
+"t": 8.307,
+"e": 10.16,
+"sub": "The oak trees drop acorns,",
+"out": 10.133
+},
+{
+"t": 10.083,
+"e": 12.447,
+"sub": "and the beech trees drop beech nuts.",
+"out": 12.688
+},
+{
+"t": 12.638,
+"e": 15.396,
+"sub": "For a few weeks, the forest floor is free food.",
+"out": 15.393
+},
+{
+"t": 15.343,
+"e": 17.045,
+"sub": "This is called pannage.",
+"out": 17.645
+},
+{
+"t": 17.712,
+"e": 20.064,
+"sub": "But the woods are not yours.",
+"out": 20.223
+},
+{
+"t": 20.173,
+"e": 22.049,
+"sub": "They belong to the lord.",
+"out": 22.231
+},
+{
+"t": 22.181,
+"e": 23.361,
+"sub": "So you pay him.",
+"out": 23.555
+},
+{
+"t": 23.505,
+"e": 26.624,
+"sub": "Often a pig for every so many you send in,",
+"out": 26.62
+},
+{
+"t": 26.57,
+"e": 28.737,
+"sub": "or a small fee for each one.",
+"out": 29.337
+},
+{
+"t": 29.38,
+"e": 33.09,
+"sub": "A swineherd takes the whole village's pigs in together.",
+"out": 33.284
+},
+{
+"t": 33.234,
+"e": 36.794,
+"sub": "They root, they fatten, and they come home heavy.",
+"out": 37.394
+},
+{
+"t": 37.444,
+"e": 40.877,
+"sub": "And then, before winter, most of them are killed.",
+"out": 41.117
+},
+{
+"t": 41.067,
+"e": 41.991,
+"sub": "Salted.",
+"out": 42.011
+},
+{
+"t": 41.961,
+"e": 43.338,
+"sub": "Hung in the smoke.",
+"out": 43.938
+},
+{
+"t": 43.988,
+"e": 47.884,
+"sub": "That acorn season is your meat for the whole year.",
+"out": 48.484
+},
+{
+"t": 48.527,
+"e": 51.344,
+"sub": "That is what an ordinary life is.",
+"out": 51.503
+},
+{
+"t": 51.453,
+"e": 52.598,
+"sub": "Not small.",
+"out": 52.792
+},
+{
+"t": 52.742,
+"e": 55.814,
+"sub": "Just planned, one pig at a time.",
+"out": 56.414
+}
+]
