@@ -1,0 +1,8 @@
+«Бишкек: ожидание и реальность» — credits and licences
+
+Style & tooling: Lemo-Opuscar, style "Paper Pop-up Book" — https://github.com/lemomo-ai/lemo-opuscar (render tools: MIT, © SecondFirst Pty Ltd t/a LemoLab).
+3D: three.js r170 (MIT). Real-world props from Poly Haven (CC0): american_walnut_veneer (desk), tea_set_01, desk_lamp_arm_01 — polyhaven.com.
+Fonts: Nunito (Vernon Adams et al.) and Rubik (Hubert & Fischer), SIL Open Font License 1.1.
+Voice: ElevenLabs Text-to-Speech, voice "Lev Lavrin – Energetic Video Explainer", model eleven_multilingual_v2 (used under the account's ElevenLabs terms).
+Music & sound effects: original, synthesized in code for this film (music.py).
+Paper art, characters and the book: drawn and built in code for this film (book.js).
