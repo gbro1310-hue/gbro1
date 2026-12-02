@@ -231,7 +231,7 @@ const PIECES = [
 PIECES.forEach(sp => { for (const k of ['exp', 'real']) sp[k].forEach(p => { p.g.position.set(p.x, PAGE_Y, p.z); }); });
 // hanging signs on strings
 const SIGN_EXP = card(sign('ОЖИДАНИЕ', '#2fa36b'), 0.045), SIGN_REAL = card(sign('РЕАЛЬНОСТЬ', '#e4433a'), 0.045);
-[SIGN_EXP, SIGN_REAL].forEach(s => { s.children[0].position.y = -0.03; const strM = new THREE.LineBasicMaterial({ color: '#efe6d2' }); for (const x of [-0.035, 0.035]) s.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(x, -0.01, 0), new THREE.Vector3(x, 0.3, 0)]), strM)); });
+[SIGN_EXP, SIGN_REAL].forEach(s => { s.children[0].position.y = -0.03; s.children[0].castShadow = false; const strM = new THREE.LineBasicMaterial({ color: '#efe6d2' }); for (const x of [-0.035, 0.035]) s.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(x, -0.01, 0), new THREE.Vector3(x, 0.3, 0)]), strM)); });
 // the pull-tab at the front edge of the page
 const TAB = card(tabArt(), 0.03); TAB.rotation.x = -Math.PI / 2;
 // the turning leaf: a strip that curls as it swings over the gutter
