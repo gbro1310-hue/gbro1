@@ -85,3 +85,8 @@ strike/voice.wav
 strike/voice/voice_raw.mp3
 strike/*.mp4
 strike/fonts/*.woff2
+tomb-day/out/
+tomb-day/voice.wav
+tomb-day/voice/voice_raw.mp3
+tomb-day/*.mp4
+tomb-day/fonts/*.woff2
