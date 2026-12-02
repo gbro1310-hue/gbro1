@@ -13,14 +13,14 @@ Run the whole pipeline without asking:
 4. **QC:** duration, −14 LUFS, a contact sheet; send the owner a 540p preview.
 5. **Metadata from vidIQ:** title, description, hashtags, tags (`generate_titles`, `score_title`, etc.). Without credits, write them in `<project>/METADATA.md` and say so.
 6. **Schedule through vidIQ** (`video_upload` → `social_post_draft_create` → `social_post_publish`):
-   - **cadence (owner, 30 Nov 2026): 3 Shorts every day, and a long video every other day** (long days: 30 Nov, 2 Dec, 4 Dec, … — even-numbered days from 30 Nov);
-   - slots (UTC): Shorts 06:30, 11:00, 17:00 (09:30, 14:00, 20:00 Moscow); long video 14:30 (17:30 Moscow); use what vidIQ (`subscriber_insights`) recommends when it has credits;
+   - **cadence (owner, 2 Dec 2026): 1 Short every day, and 3 long videos a week** — long videos on Monday, Wednesday and Friday;
+   - slots (UTC): the Short at 06:30 (09:30 Moscow); the long video at 14:30 (17:30 Moscow); use what vidIQ (`subscriber_insights`) recommends when it has credits;
    - fill the next free slots, today first (check `social_post_list`); a slot already past is skipped, never reused;
    - the time must still be in the future when publishing (check `date -u` first);
    - public, category 27, English;
    - «делай» counts as approval to schedule; report links and times afterwards.
 7. Do NOT reschedule an already scheduled YouTube video through vidIQ: it uploads a duplicate copy. Ask the owner to change it in YouTube Studio instead.
 
-A daily scheduled task fires «делай» for the day's batch (3 Shorts, plus the long video on long days).
+A daily scheduled task fires «делай» for the day's batch (1 Short, plus the long video on Mon/Wed/Fri). It prepares the next day's Short ahead when today's slot is already filled.
 
 Commit the project folder (sources, not mp4) to the working branch.
