@@ -1,0 +1,7 @@
+«Зима в Бишкеке» — credits and licences
+
+Style & tooling: Lemo-Opuscar, style "Paper-cut Lightbox" — https://github.com/lemomo-ai/lemo-opuscar (render tools: MIT, © SecondFirst Pty Ltd t/a LemoLab).
+Font: Cormorant Garamond (Christian Thalmann), SIL Open Font License 1.1.
+Voices: ElevenLabs Text-to-Speech, model eleven_multilingual_v2 — Lev Lavrin (narrator), Marina (mama); used under the account's ElevenLabs terms.
+Music & sound effects: original, synthesized in code for this film (music.py), including a modelled komuz.
+Paper layers, silhouettes and the lightbox: drawn in code for this film (lantern.js).
