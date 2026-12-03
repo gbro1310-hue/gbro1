@@ -99,3 +99,8 @@ own-bread/out/
 own-bread/voice.wav
 own-bread/voice/voice_raw.mp3
 own-bread/*.mp4
+gong/out/
+gong/voice.wav
+gong/voice/voice_raw.mp3
+gong/*.mp4
+gong/fonts/*.woff2

@@ -1,0 +1,140 @@
+[
+{
+"t": 0.9,
+"e": 2.904,
+"sub": "London, the thirteen hundreds.",
+"out": 2.877
+},
+{
+"t": 2.827,
+"e": 5.133,
+"sub": "You work at night, and you are paid better than",
+"out": 5.153
+},
+{
+"t": 5.103,
+"e": 6.875,
+"sub": "almost anyone on your street.",
+"out": 7.475
+},
+{
+"t": 7.518,
+"e": 9.231,
+"sub": "You are a gong farmer.",
+"out": 9.831
+},
+{
+"t": 9.881,
+"e": 11.851,
+"sub": "Under the houses are cesspits.",
+"out": 11.94
+},
+{
+"t": 11.89,
+"e": 14.649,
+"sub": "Every few years, someone has to empty them.",
+"out": 14.645
+},
+{
+"t": 14.595,
+"e": 15.473,
+"sub": "By hand.",
+"out": 15.493
+},
+{
+"t": 15.443,
+"e": 16.332,
+"sub": "By bucket.",
+"out": 16.351
+},
+{
+"t": 16.301,
+"e": 17.272,
+"sub": "By lantern.",
+"out": 17.872
+},
+{
+"t": 17.915,
+"e": 20.859,
+"sub": "You work after dark, so the street doesn't have to",
+"out": 20.891
+},
+{
+"t": 20.841,
+"e": 22.473,
+"sub": "smell it while it's awake.",
+"out": 23.073
+},
+{
+"t": 23.14,
+"e": 27.222,
+"sub": "In twelve eighty-one, thirteen men spent five nights clearing the",
+"out": 27.241
+},
+{
+"t": 27.191,
+"e": 28.94,
+"sub": "latrine of Newgate prison.",
+"out": 28.96
+},
+{
+"t": 28.91,
+"e": 31.656,
+"sub": "They were paid far more than a labourer's wage for",
+"out": 31.688
+},
+{
+"t": 31.638,
+"e": 32.713,
+"sub": "every one of them.",
+"out": 33.313
+},
+{
+"t": 33.356,
+"e": 35.093,
+"sub": "And it is dangerous.",
+"out": 35.101
+},
+{
+"t": 35.051,
+"e": 38.437,
+"sub": "In thirteen twenty-six, a man called Richard the Raker fell",
+"out": 38.445
+},
+{
+"t": 38.395,
+"e": 40.585,
+"sub": "through his own rotten privy floor,",
+"out": 40.558
+},
+{
+"t": 40.508,
+"e": 42.396,
+"sub": "and drowned in the pit below.",
+"out": 42.996
+},
+{
+"t": 43.039,
+"e": 45.983,
+"sub": "That is what an ordinary life is.",
+"out": 46.316
+},
+{
+"t": 46.266,
+"e": 47.121,
+"sub": "Not small.",
+"out": 47.21
+},
+{
+"t": 47.16,
+"e": 48.549,
+"sub": "Just done in the dark,",
+"out": 48.545
+},
+{
+"t": 48.495,
+"e": 50.325,
+"sub": "so nobody has to see it.",
+"out": 50.925
+}
+]
