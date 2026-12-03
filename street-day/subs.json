@@ -1,0 +1,536 @@
+[
+{
+"t": 0.9,
+"e": 2.393,
+"sub": "It is morning in London,",
+"out": 2.366
+},
+{
+"t": 2.316,
+"e": 3.937,
+"sub": "around the year thirteen hundred,",
+"out": 3.911
+},
+{
+"t": 3.861,
+"e": 5.795,
+"sub": "and you step out of your front door.",
+"out": 5.768
+},
+{
+"t": 5.718,
+"e": 7.815,
+"sub": "Here is the part nobody tells you.",
+"out": 7.788
+},
+{
+"t": 7.738,
+"e": 9.649,
+"sub": "Your street is not just a street.",
+"out": 9.623
+},
+{
+"t": 9.573,
+"e": 10.915,
+"sub": "It is your kitchen tap,",
+"out": 10.888
+},
+{
+"t": 10.838,
+"e": 14.154,
+"sub": "your rubbish bin, your shop window and your police station.",
+"out": 14.754
+},
+{
+"t": 14.797,
+"e": 15.733,
+"sub": "Start with water.",
+"out": 15.706
+},
+{
+"t": 15.656,
+"e": 17.346,
+"sub": "There is no tap in your house.",
+"out": 17.355
+},
+{
+"t": 17.305,
+"e": 19.668,
+"sub": "If you are lucky, you live near Cheapside,",
+"out": 19.642
+},
+{
+"t": 19.592,
+"e": 22.594,
+"sub": "where the Great Conduit brings fresh water in lead pipes",
+"out": 22.591
+},
+{
+"t": 22.541,
+"e": 24.208,
+"sub": "from springs outside the city.",
+"out": 24.181
+},
+{
+"t": 24.131,
+"e": 25.195,
+"sub": "You queue for it.",
+"out": 25.191
+},
+{
+"t": 25.141,
+"e": 26.657,
+"sub": "Or you pay a water carrier,",
+"out": 26.63
+},
+{
+"t": 26.58,
+"e": 29.281,
+"sub": "a man with a big wooden tankard on his shoulder,",
+"out": 29.254
+},
+{
+"t": 29.204,
+"e": 30.57,
+"sub": "to bring it to your door.",
+"out": 30.543
+},
+{
+"t": 30.493,
+"e": 32.218,
+"sub": "Everyone else drinks from wells,",
+"out": 32.215
+},
+{
+"t": 32.165,
+"e": 35.411,
+"sub": "or from the Thames, and nobody really trusts the Thames.",
+"out": 36.011
+},
+{
+"t": 36.054,
+"e": 37.222,
+"sub": "Now look at the houses.",
+"out": 37.196
+},
+{
+"t": 37.146,
+"e": 39.324,
+"sub": "The upper floors stick out over the street,",
+"out": 39.32
+},
+{
+"t": 39.27,
+"e": 40.786,
+"sub": "each one a little further,",
+"out": 40.76
+},
+{
+"t": 40.71,
+"e": 43.631,
+"sub": "so neighbours on opposite sides almost touch.",
+"out": 43.627
+},
+{
+"t": 43.577,
+"e": 45.442,
+"sub": "It gives you more room upstairs,",
+"out": 45.415
+},
+{
+"t": 45.365,
+"e": 48.286,
+"sub": "and it makes the street below dark even at noon.",
+"out": 48.26
+},
+{
+"t": 48.21,
+"e": 49.68,
+"sub": "And look at the roofs.",
+"out": 49.676
+},
+{
+"t": 49.626,
+"e": 52.28,
+"sub": "After a great fire in twelve twelve,",
+"out": 52.277
+},
+{
+"t": 52.227,
+"e": 55.159,
+"sub": "the city banned new roofs of straw and reed.",
+"out": 55.202
+},
+{
+"t": 55.152,
+"e": 57.238,
+"sub": "Tile, boards or lead.",
+"out": 57.211
+},
+{
+"t": 57.161,
+"e": 60.152,
+"sub": "A thatched roof is how a whole street burns.",
+"out": 60.752
+},
+{
+"t": 60.795,
+"e": 61.928,
+"sub": "Now look down.",
+"out": 61.924
+},
+{
+"t": 61.874,
+"e": 64.273,
+"sub": "The street slopes to a channel in the middle,",
+"out": 64.281
+},
+{
+"t": 64.231,
+"e": 66.862,
+"sub": "the kennel, and that is where everything goes.",
+"out": 66.894
+},
+{
+"t": 66.844,
+"e": 69.115,
+"sub": "Rain, kitchen water, and worse.",
+"out": 69.123
+},
+{
+"t": 69.073,
+"e": 71.75,
+"sub": "The city pays men called rakers to sweep it up",
+"out": 71.758
+},
+{
+"t": 71.708,
+"e": 73.84,
+"sub": "and cart it away, ward by ward.",
+"out": 73.813
+},
+{
+"t": 73.763,
+"e": 75.465,
+"sub": "But it is never enough.",
+"out": 75.438
+},
+{
+"t": 75.388,
+"e": 77.578,
+"sub": "The rules tell you to keep the front of your",
+"out": 77.598
+},
+{
+"t": 77.548,
+"e": 78.681,
+"sub": "own house clean.",
+"out": 78.678
+},
+{
+"t": 78.628,
+"e": 79.785,
+"sub": "Most people try.",
+"out": 79.804
+},
+{
+"t": 79.754,
+"e": 80.992,
+"sub": "Some people do not.",
+"out": 81.592
+},
+{
+"t": 81.658,
+"e": 83.407,
+"sub": "And watch out for pigs.",
+"out": 83.415
+},
+{
+"t": 83.365,
+"e": 86.031,
+"sub": "Townspeople keep them, and pigs wander.",
+"out": 86.027
+},
+{
+"t": 85.977,
+"e": 89.107,
+"sub": "So the city passed rules against pigs in the streets.",
+"out": 89.139
+},
+{
+"t": 89.089,
+"e": 91.592,
+"sub": "Officers could kill a stray pig on the spot,",
+"out": 91.565
+},
+{
+"t": 91.515,
+"e": 93.752,
+"sub": "and the owner could buy it back for a fee,",
+"out": 93.772
+},
+{
+"t": 93.722,
+"e": 94.681,
+"sub": "or lose it.",
+"out": 95.281
+},
+{
+"t": 95.324,
+"e": 96.039,
+"sub": "Look up.",
+"out": 96.035
+},
+{
+"t": 95.985,
+"e": 97.804,
+"sub": "Every shop has a sign,",
+"out": 97.8
+},
+{
+"t": 97.75,
+"e": 100.137,
+"sub": "because most of your neighbours cannot read.",
+"out": 100.134
+},
+{
+"t": 100.084,
+"e": 102.68,
+"sub": "A bush on a pole means ale is sold here.",
+"out": 102.653
+},
+{
+"t": 102.603,
+"e": 104.421,
+"sub": "A key, a boot, a pot,",
+"out": 104.395
+},
+{
+"t": 104.345,
+"e": 105.559,
+"sub": "a bunch of grapes.",
+"out": 105.602
+},
+{
+"t": 105.552,
+"e": 107.579,
+"sub": "The signs hang out over the street,",
+"out": 107.553
+},
+{
+"t": 107.503,
+"e": 109.762,
+"sub": "and they grew so long that the city had to",
+"out": 109.804
+},
+{
+"t": 109.754,
+"e": 110.447,
+"sub": "limit them.",
+"out": 110.42
+},
+{
+"t": 110.37,
+"e": 113.314,
+"sub": "An alehouse pole was not allowed to reach more than",
+"out": 113.346
+},
+{
+"t": 113.296,
+"e": 115.033,
+"sub": "seven feet over the road.",
+"out": 115.633
+},
+{
+"t": 115.699,
+"e": 118.121,
+"sub": "Your shop is the front room of your house.",
+"out": 118.094
+},
+{
+"t": 118.044,
+"e": 120.292,
+"sub": "A shutter folds down into a counter,",
+"out": 120.265
+},
+{
+"t": 120.215,
+"e": 122.358,
+"sub": "and you sell straight onto the street.",
+"out": 122.331
+},
+{
+"t": 122.281,
+"e": 125.284,
+"sub": "Butchers in one street, fishmongers in another,",
+"out": 125.292
+},
+{
+"t": 125.242,
+"e": 126.7,
+"sub": "goldsmiths in another.",
+"out": 126.673
+},
+{
+"t": 126.623,
+"e": 128.07,
+"sub": "Even the names tell you.",
+"out": 128.043
+},
+{
+"t": 127.993,
+"e": 128.767,
+"sub": "Bread Street.",
+"out": 128.763
+},
+{
+"t": 128.713,
+"e": 129.405,
+"sub": "Milk Street.",
+"out": 129.378
+},
+{
+"t": 129.328,
+"e": 130.067,
+"sub": "Wood Street.",
+"out": 130.04
+},
+{
+"t": 129.99,
+"e": 132.099,
+"sub": "Cheapside itself means the market.",
+"out": 132.072
+},
+{
+"t": 132.022,
+"e": 134.955,
+"sub": "Trades stay together, so the city can check their weights",
+"out": 134.951
+},
+{
+"t": 134.901,
+"e": 136.0,
+"sub": "and their prices.",
+"out": 136.6
+},
+{
+"t": 136.689,
+"e": 138.287,
+"sub": "And if something goes wrong,",
+"out": 138.306
+},
+{
+"t": 138.256,
+"e": 140.388,
+"sub": "the street is also your police.",
+"out": 140.361
+},
+{
+"t": 140.311,
+"e": 141.584,
+"sub": "If you see a thief,",
+"out": 141.592
+},
+{
+"t": 141.542,
+"e": 143.43,
+"sub": "you must raise the hue and cry.",
+"out": 143.438
+},
+{
+"t": 143.388,
+"e": 146.402,
+"sub": "You shout, and everyone who hears it has to drop",
+"out": 146.399
+},
+{
+"t": 146.349,
+"e": 148.12,
+"sub": "what they are doing and chase.",
+"out": 148.116
+},
+{
+"t": 148.066,
+"e": 149.594,
+"sub": "If you do not join in,",
+"out": 149.614
+},
+{
+"t": 149.564,
+"e": 151.034,
+"sub": "you can be fined.",
+"out": 151.634
+},
+{
+"t": 151.677,
+"e": 154.749,
+"sub": "Then evening comes, and the bell rings for curfew.",
+"out": 154.873
+},
+{
+"t": 154.823,
+"e": 156.119,
+"sub": "The taverns shut.",
+"out": 156.092
+},
+{
+"t": 156.042,
+"e": 157.211,
+"sub": "The gates close.",
+"out": 157.184
+},
+{
+"t": 157.134,
+"e": 160.206,
+"sub": "And the street that was everyone's all day belongs to",
+"out": 160.295
+},
+{
+"t": 160.245,
+"e": 161.785,
+"sub": "no one until morning.",
+"out": 162.385
+},
+{
+"t": 162.428,
+"e": 164.618,
+"sub": "That is what an ordinary life is.",
+"out": 164.707
+},
+{
+"t": 164.657,
+"e": 165.57,
+"sub": "Not small.",
+"out": 165.589
+},
+{
+"t": 165.539,
+"e": 168.17,
+"sub": "Just lived in public, on one narrow street,",
+"out": 168.144
+},
+{
+"t": 168.094,
+"e": 169.494,
+"sub": "with everyone watching.",
+"out": 170.094
+},
+{
+"t": 170.137,
+"e": 171.839,
+"sub": "And if you want more of these,",
+"out": 171.859
+},
+{
+"t": 171.809,
+"e": 174.01,
+"sub": "one ordinary life at a time,",
+"out": 174.007
+},
+{
+"t": 173.957,
+"e": 177.423,
+"sub": "subscribing is the whole business model of this channel.",
+"out": 178.023
+}
+]

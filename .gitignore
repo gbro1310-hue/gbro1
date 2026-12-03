@@ -104,3 +104,8 @@ gong/voice.wav
 gong/voice/voice_raw.mp3
 gong/*.mp4
 gong/fonts/*.woff2
+street-day/out/
+street-day/voice.wav
+street-day/voice/voice_raw.mp3
+street-day/*.mp4
+street-day/fonts/*.woff2
