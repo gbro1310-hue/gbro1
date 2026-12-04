@@ -109,3 +109,8 @@ street-day/voice.wav
 street-day/voice/voice_raw.mp3
 street-day/*.mp4
 street-day/fonts/*.woff2
+rushes/out/
+rushes/voice.wav
+rushes/voice/voice_raw.mp3
+rushes/*.mp4
+rushes/fonts/*.woff2
