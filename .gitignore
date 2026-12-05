@@ -114,3 +114,8 @@ rushes/voice.wav
 rushes/voice/voice_raw.mp3
 rushes/*.mp4
 rushes/fonts/*.woff2
+market-day/out/
+market-day/voice.wav
+market-day/voice/voice_raw.mp3
+market-day/*.mp4
+market-day/fonts/*.woff2

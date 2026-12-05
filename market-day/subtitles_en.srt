@@ -1,0 +1,307 @@
+1
+00:00:00,900 --> 00:00:03,446
+It is market day in a small English town,
+
+2
+00:00:03,396 --> 00:00:05,083
+around the year thirteen hundred.
+
+3
+00:00:05,033 --> 00:00:07,742
+You have walked six miles with eggs in a basket,
+
+4
+00:00:07,692 --> 00:00:09,983
+and you are not allowed to sell a single one
+
+5
+00:00:09,933 --> 00:00:10,853
+yet.
+
+6
+00:00:10,931 --> 00:00:11,805
+Here is why.
+
+7
+00:00:11,755 --> 00:00:14,777
+The market only exists because the king said so.
+
+8
+00:00:14,727 --> 00:00:16,391
+Your town has a charter,
+
+9
+00:00:16,341 --> 00:00:19,259
+a written licence, with a fixed day of the week.
+
+10
+00:00:19,209 --> 00:00:20,466
+A lawyer of the time,
+
+11
+00:00:20,416 --> 00:00:23,555
+Bracton, wrote that markets should sit at least six and
+
+12
+00:00:23,505 --> 00:00:25,110
+two-thirds miles apart.
+
+13
+00:00:25,060 --> 00:00:27,038
+That is about a day's walk there,
+
+14
+00:00:26,988 --> 00:00:29,952
+a day's business, and a walk home.
+
+15
+00:00:30,030 --> 00:00:31,682
+So you wait for the bell.
+
+16
+00:00:31,632 --> 00:00:34,793
+Buying or selling before the market opens has a name:
+
+17
+00:00:34,743 --> 00:00:35,896
+forestalling.
+
+18
+00:00:35,846 --> 00:00:37,510
+Catching sellers on the road,
+
+19
+00:00:37,460 --> 00:00:40,401
+buying their goods cheap, then selling them dear in the
+
+20
+00:00:40,351 --> 00:00:40,970
+square.
+
+21
+00:00:40,920 --> 00:00:43,768
+Towns fined it again and again.
+
+22
+00:00:43,811 --> 00:00:45,347
+The bell rings.
+
+23
+00:00:45,297 --> 00:00:46,671
+Now you can set up.
+
+24
+00:00:46,621 --> 00:00:48,645
+But a stall costs money.
+
+25
+00:00:48,595 --> 00:00:50,990
+The lord of the market takes a toll for the
+
+26
+00:00:50,940 --> 00:00:53,277
+stall, and sometimes for the cart,
+
+27
+00:00:53,227 --> 00:00:55,181
+the horse and the goods.
+
+28
+00:00:55,131 --> 00:00:57,132
+Stallage, the records call it.
+
+29
+00:00:57,082 --> 00:00:58,827
+Even the ground costs.
+
+30
+00:00:58,777 --> 00:01:01,288
+If you drive a post into the square for your
+
+31
+00:01:01,238 --> 00:01:03,668
+awning, some towns charge pickage,
+
+32
+00:01:03,618 --> 00:01:06,048
+a toll for breaking the ground.
+
+33
+00:01:06,091 --> 00:01:08,707
+Around you, most of the small sellers are women.
+
+34
+00:01:08,657 --> 00:01:11,157
+Butter, cheese, eggs, poultry.
+
+35
+00:01:11,107 --> 00:01:13,873
+The records call the small retailers hucksters,
+
+36
+00:01:13,823 --> 00:01:15,418
+and they are watched closely,
+
+37
+00:01:15,368 --> 00:01:17,693
+because they buy to sell again.
+
+38
+00:01:17,759 --> 00:01:19,121
+Your eggs are counted.
+
+39
+00:01:19,071 --> 00:01:22,024
+Bread and ale are checked against the official price.
+
+40
+00:01:21,974 --> 00:01:24,682
+Cloth is measured with the town's own yard.
+
+41
+00:01:24,632 --> 00:01:26,842
+The scales and weights are the town's,
+
+42
+00:01:26,792 --> 00:01:29,327
+not yours, and the town keeps them honest,
+
+43
+00:01:29,277 --> 00:01:32,450
+because a market that cheats loses its buyers to the
+
+44
+00:01:32,400 --> 00:01:33,913
+next town.
+
+45
+00:01:33,956 --> 00:01:35,550
+And when something goes wrong,
+
+46
+00:01:35,500 --> 00:01:37,848
+there is a court right there in the market.
+
+47
+00:01:37,798 --> 00:01:40,055
+It is called the court of piepowder.
+
+48
+00:01:40,005 --> 00:01:42,713
+The name comes from the French for dusty feet,
+
+49
+00:01:42,663 --> 00:01:45,732
+because it judged travelling traders while the dust of the
+
+50
+00:01:45,682 --> 00:01:47,114
+road was still on them.
+
+51
+00:01:47,064 --> 00:01:49,784
+A dispute in the morning could be settled before the
+
+52
+00:01:49,734 --> 00:01:51,421
+market closed.
+
+53
+00:01:51,464 --> 00:01:54,242
+Sellers who cheated were punished in public.
+
+54
+00:01:54,192 --> 00:01:56,309
+In London, in thirteen sixty-four,
+
+55
+00:01:56,259 --> 00:01:59,327
+a taverner called John Penrose sold bad wine.
+
+56
+00:01:59,277 --> 00:02:01,893
+His sentence: drink a draught of it himself,
+
+57
+00:02:01,843 --> 00:02:03,716
+have the rest poured over his head,
+
+58
+00:02:03,666 --> 00:02:05,771
+and give up the trade.
+
+59
+00:02:05,814 --> 00:02:08,383
+And what do you buy with your egg money?
+
+60
+00:02:08,333 --> 00:02:10,589
+Salt, which you cannot make at home.
+
+61
+00:02:10,539 --> 00:02:11,366
+A new knife.
+
+62
+00:02:11,316 --> 00:02:12,342
+A little cloth.
+
+63
+00:02:12,292 --> 00:02:13,897
+Maybe a fish for Friday,
+
+64
+00:02:13,847 --> 00:02:16,893
+because the Church says no meat that day.
+
+65
+00:02:16,936 --> 00:02:19,296
+By afternoon the square is a mess.
+
+66
+00:02:19,246 --> 00:02:22,163
+Straw, dung, broken eggs, fish heads.
+
+67
+00:02:22,113 --> 00:02:23,533
+The stalls come down.
+
+68
+00:02:23,483 --> 00:02:24,961
+The tolls are counted.
+
+69
+00:02:24,911 --> 00:02:26,819
+And you walk six miles home,
+
+70
+00:02:26,769 --> 00:02:29,988
+with a lighter basket and a few coins.
+
+71
+00:02:30,031 --> 00:02:32,856
+That is what an ordinary life is.
+
+72
+00:02:32,806 --> 00:02:33,762
+Not small.
+
+73
+00:02:33,712 --> 00:02:36,002
+Just weighed, measured and taxed,
+
+74
+00:02:35,952 --> 00:02:38,499
+one market day at a time.
+
+75
+00:02:38,565 --> 00:02:40,380
+And if you want more of these,
+
+76
+00:02:40,330 --> 00:02:42,493
+one ordinary life at a time,
+
+77
+00:02:42,443 --> 00:02:46,278
+subscribing is the whole business model of this channel.
