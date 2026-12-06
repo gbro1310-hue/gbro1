@@ -119,3 +119,8 @@ market-day/voice.wav
 market-day/voice/voice_raw.mp3
 market-day/*.mp4
 market-day/fonts/*.woff2
+tally/out/
+tally/voice.wav
+tally/voice/voice_raw.mp3
+tally/*.mp4
+tally/fonts/*.woff2

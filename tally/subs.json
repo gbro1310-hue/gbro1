@@ -1,0 +1,152 @@
+[
+{
+"t": 0.9,
+"e": 2.637,
+"sub": "England, the twelve hundreds.",
+"out": 2.633
+},
+{
+"t": 2.583,
+"e": 4.042,
+"sub": "You owe the king money,",
+"out": 4.038
+},
+{
+"t": 3.988,
+"e": 5.667,
+"sub": "and your receipt is a stick.",
+"out": 6.267
+},
+{
+"t": 6.317,
+"e": 8.565,
+"sub": "A hazel stick, notched across.",
+"out": 8.573
+},
+{
+"t": 8.523,
+"e": 10.817,
+"sub": "Each size of notch is a different sum.",
+"out": 10.813
+},
+{
+"t": 10.763,
+"e": 13.255,
+"sub": "A hand's width for a thousand pounds.",
+"out": 13.286
+},
+{
+"t": 13.236,
+"e": 15.38,
+"sub": "A barleycorn for one pound.",
+"out": 15.353
+},
+{
+"t": 15.303,
+"e": 17.481,
+"sub": "A thin little cut for a penny.",
+"out": 18.081
+},
+{
+"t": 18.131,
+"e": 20.704,
+"sub": "Then the stick is split down its length,",
+"out": 20.863
+},
+{
+"t": 20.813,
+"e": 22.956,
+"sub": "straight through every notch.",
+"out": 23.196
+},
+{
+"t": 23.146,
+"e": 24.605,
+"sub": "You keep the longer half,",
+"out": 24.578
+},
+{
+"t": 24.528,
+"e": 25.371,
+"sub": "the stock.",
+"out": 25.495
+},
+{
+"t": 25.445,
+"e": 27.67,
+"sub": "The Exchequer keeps the shorter half,",
+"out": 27.724
+},
+{
+"t": 27.674,
+"e": 28.715,
+"sub": "the foil.",
+"out": 29.315
+},
+{
+"t": 29.358,
+"e": 30.758,
+"sub": "Nobody can cheat.",
+"out": 30.998
+},
+{
+"t": 30.948,
+"e": 33.289,
+"sub": "No two sticks split the same way.",
+"out": 33.564
+},
+{
+"t": 33.514,
+"e": 35.832,
+"sub": "Only your half fits theirs.",
+"out": 36.432
+},
+{
+"t": 36.51,
+"e": 39.408,
+"sub": "England kept using them for six hundred years.",
+"out": 39.648
+},
+{
+"t": 39.598,
+"e": 43.495,
+"sub": "In eighteen thirty-four, the government finally burned the old ones,",
+"out": 43.491
+},
+{
+"t": 43.441,
+"e": 45.166,
+"sub": "in a furnace under Parliament.",
+"out": 45.325
+},
+{
+"t": 45.275,
+"e": 47.814,
+"sub": "The fire got out, and most of the Palace of",
+"out": 47.833
+},
+{
+"t": 47.783,
+"e": 49.369,
+"sub": "Westminster burned down.",
+"out": 49.969
+},
+{
+"t": 50.059,
+"e": 52.574,
+"sub": "That is what an ordinary life is.",
+"out": 52.582
+},
+{
+"t": 52.532,
+"e": 53.514,
+"sub": "Not small.",
+"out": 53.522
+},
+{
+"t": 53.472,
+"e": 56.057,
+"sub": "Just counted, one notch at a time.",
+"out": 56.657
+}
+]
