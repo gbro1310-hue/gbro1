@@ -1,0 +1,410 @@
+[
+{
+"t": 0.9,
+"e": 2.451,
+"sub": "It is evening on the road,",
+"out": 2.448
+},
+{
+"t": 2.398,
+"e": 5.261,
+"sub": "somewhere in England, around the year fourteen hundred.",
+"out": 5.269
+},
+{
+"t": 5.219,
+"e": 7.618,
+"sub": "You have been walking or riding since dawn,",
+"out": 7.591
+},
+{
+"t": 7.541,
+"e": 8.651,
+"sub": "and you need a bed.",
+"out": 8.647
+},
+{
+"t": 8.597,
+"e": 10.625,
+"sub": "So you look for a bush on a pole,",
+"out": 10.598
+},
+{
+"t": 10.548,
+"e": 13.376,
+"sub": "or a painted sign, and you walk into an inn.",
+"out": 13.976
+},
+{
+"t": 14.066,
+"e": 16.674,
+"sub": "You could have knocked at a monastery instead.",
+"out": 16.693
+},
+{
+"t": 16.643,
+"e": 19.53,
+"sub": "Monks were bound by their rule to take in travellers,",
+"out": 19.503
+},
+{
+"t": 19.453,
+"e": 22.049,
+"sub": "and many did, especially pilgrims and the poor.",
+"out": 22.022
+},
+{
+"t": 21.972,
+"e": 24.65,
+"sub": "But a monastery's guest house was charity.",
+"out": 24.623
+},
+{
+"t": 24.573,
+"e": 25.95,
+"sub": "An inn is business.",
+"out": 25.923
+},
+{
+"t": 25.873,
+"e": 28.017,
+"sub": "You pay, and you get what you pay for.",
+"out": 28.617
+},
+{
+"t": 28.683,
+"e": 30.42,
+"sub": "Here is the first surprise.",
+"out": 30.417
+},
+{
+"t": 30.367,
+"e": 31.987,
+"sub": "The bed is not yours.",
+"out": 32.019
+},
+{
+"t": 31.969,
+"e": 34.089,
+"sub": "Beds are big, and they are shared.",
+"out": 34.097
+},
+{
+"t": 34.047,
+"e": 36.202,
+"sub": "You may climb in next to a stranger,",
+"out": 36.198
+},
+{
+"t": 36.148,
+"e": 37.595,
+"sub": "two or three to a bed,",
+"out": 37.568
+},
+{
+"t": 37.518,
+"e": 39.499,
+"sub": "and nobody thinks that is strange.",
+"out": 39.496
+},
+{
+"t": 39.446,
+"e": 42.645,
+"sub": "A phrase book printed in England in the fourteen eighties",
+"out": 42.653
+},
+{
+"t": 42.603,
+"e": 45.397,
+"sub": "teaches travellers what to say at an inn:",
+"out": 45.393
+},
+{
+"t": 45.343,
+"e": 48.206,
+"sub": "ask for the bill, ask if the sheets are clean,",
+"out": 48.179
+},
+{
+"t": 48.129,
+"e": 49.924,
+"sub": "and wish your host good night.",
+"out": 50.524
+},
+{
+"t": 50.567,
+"e": 52.513,
+"sub": "Your horse costs money too.",
+"out": 52.638
+},
+{
+"t": 52.588,
+"e": 54.963,
+"sub": "Hay, oats, a place in the stable.",
+"out": 55.087
+},
+{
+"t": 55.037,
+"e": 58.179,
+"sub": "In London, the city kept setting the price an innkeeper",
+"out": 58.176
+},
+{
+"t": 58.126,
+"e": 60.815,
+"sub": "could charge for them, and fined the ones who charged",
+"out": 60.835
+},
+{
+"t": 60.785,
+"e": 61.256,
+"sub": "more.",
+"out": 61.229
+},
+{
+"t": 61.179,
+"e": 63.799,
+"sub": "A traveller's horse could eat more than he did.",
+"out": 64.399
+},
+{
+"t": 64.442,
+"e": 65.97,
+"sub": "Now, the rules.",
+"out": 65.943
+},
+{
+"t": 65.893,
+"e": 69.255,
+"sub": "In London, the man who keeps the inn is answerable",
+"out": 69.252
+},
+{
+"t": 69.202,
+"e": 69.836,
+"sub": "for you.",
+"out": 69.809
+},
+{
+"t": 69.759,
+"e": 72.193,
+"sub": "The city ordered that no one should take in a",
+"out": 72.212
+},
+{
+"t": 72.162,
+"e": 74.863,
+"sub": "stranger for longer than a day and a night unless",
+"out": 74.86
+},
+{
+"t": 74.81,
+"e": 76.999,
+"sub": "he would answer for that guest's behaviour.",
+"out": 76.973
+},
+{
+"t": 76.923,
+"e": 78.23,
+"sub": "If you commit a crime,",
+"out": 78.226
+},
+{
+"t": 78.176,
+"e": 80.157,
+"sub": "the questions start with your host.",
+"out": 80.757
+},
+{
+"t": 80.8,
+"e": 82.805,
+"sub": "And the law worked the other way too.",
+"out": 82.801
+},
+{
+"t": 82.751,
+"e": 85.312,
+"sub": "If your bag is stolen while you sleep under his",
+"out": 85.344
+},
+{
+"t": 85.294,
+"e": 87.971,
+"sub": "roof, the innkeeper can be made to pay for it.",
+"out": 87.944
+},
+{
+"t": 87.894,
+"e": 89.631,
+"sub": "That was the custom of the realm.",
+"out": 89.628
+},
+{
+"t": 89.578,
+"e": 91.408,
+"sub": "An inn was a public house,",
+"out": 91.404
+},
+{
+"t": 91.354,
+"e": 94.252,
+"sub": "open to every traveller, so the keeper had to keep",
+"out": 94.272
+},
+{
+"t": 94.222,
+"e": 95.971,
+"sub": "them and their goods safe.",
+"out": 96.571
+},
+{
+"t": 96.649,
+"e": 99.152,
+"sub": "Supper is whatever the house has.",
+"out": 99.442
+},
+{
+"t": 99.392,
+"e": 101.825,
+"sub": "Bread, pottage, ale.",
+"out": 101.984
+},
+{
+"t": 101.934,
+"e": 104.809,
+"sub": "Maybe meat, if it is not a fast day.",
+"out": 105.099
+},
+{
+"t": 105.049,
+"e": 107.842,
+"sub": "You eat at a long table with whoever else is",
+"out": 107.862
+},
+{
+"t": 107.812,
+"e": 110.795,
+"sub": "on the road: a merchant with his packs,",
+"out": 110.954
+},
+{
+"t": 110.904,
+"e": 113.477,
+"sub": "a pilgrim on the way to a shrine,",
+"out": 113.636
+},
+{
+"t": 113.586,
+"e": 116.682,
+"sub": "a messenger who will leave before light.",
+"out": 117.282
+},
+{
+"t": 117.332,
+"e": 119.382,
+"sub": "Then the evening ends early.",
+"out": 119.672
+},
+{
+"t": 119.622,
+"e": 121.998,
+"sub": "In towns, the curfew bell rings,",
+"out": 122.006
+},
+{
+"t": 121.956,
+"e": 124.668,
+"sub": "the doors are barred, and the host will not want",
+"out": 124.676
+},
+{
+"t": 124.626,
+"e": 125.689,
+"sub": "you wandering.",
+"out": 125.814
+},
+{
+"t": 125.764,
+"e": 127.292,
+"sub": "Candles cost money.",
+"out": 127.311
+},
+{
+"t": 127.261,
+"e": 130.066,
+"sub": "Most people simply go to bed when it gets dark.",
+"out": 130.666
+},
+{
+"t": 130.733,
+"e": 132.11,
+"sub": "You sleep in your shirt,",
+"out": 132.118
+},
+{
+"t": 132.068,
+"e": 133.712,
+"sub": "your purse under your pillow,",
+"out": 133.708
+},
+{
+"t": 133.658,
+"e": 135.686,
+"sub": "a stranger snoring beside you.",
+"out": 135.705
+},
+{
+"t": 135.655,
+"e": 137.775,
+"sub": "At first light, you pay what you owe,",
+"out": 137.795
+},
+{
+"t": 137.745,
+"e": 139.331,
+"sub": "your horse is brought round,",
+"out": 139.304
+},
+{
+"t": 139.254,
+"e": 140.921,
+"sub": "and you are back on the road.",
+"out": 141.521
+},
+{
+"t": 141.564,
+"e": 144.137,
+"sub": "That is what an ordinary life is.",
+"out": 144.145
+},
+{
+"t": 144.095,
+"e": 145.078,
+"sub": "Not small.",
+"out": 145.167
+},
+{
+"t": 145.117,
+"e": 148.955,
+"sub": "Just shared, one bed and one stranger at a time.",
+"out": 149.555
+},
+{
+"t": 149.598,
+"e": 151.255,
+"sub": "And if you want more of these,",
+"out": 151.274
+},
+{
+"t": 151.224,
+"e": 153.17,
+"sub": "one ordinary life at a time,",
+"out": 153.144
+},
+{
+"t": 153.094,
+"e": 156.317,
+"sub": "subscribing is the whole business model of this channel.",
+"out": 156.917
+}
+]

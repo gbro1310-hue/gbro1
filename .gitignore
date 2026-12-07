@@ -124,3 +124,17 @@ tally/voice.wav
 tally/voice/voice_raw.mp3
 tally/*.mp4
 tally/fonts/*.woff2
+inn-night/out/
+inn-night/voice.wav
+inn-night/voice/voice_raw.mp3
+inn-night/voice/tts_raw.json
+inn-night/*.mp4
+inn-night/mix.wav
+glasses/out/
+glasses/voice.wav
+glasses/voice/voice_raw.mp3
+glasses/voice/tts_raw.json
+glasses/*.mp4
+glasses/mix.wav
+inn-night/fonts/*.woff2
+glasses/fonts/*.woff2
