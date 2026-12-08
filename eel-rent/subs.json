@@ -1,0 +1,164 @@
+[
+{
+"t": 0.9,
+"e": 3.322,
+"sub": "Your rent is due, and your lord does not want",
+"out": 3.353
+},
+{
+"t": 3.303,
+"e": 4.007,
+"sub": "coins.",
+"out": 4.166
+},
+{
+"t": 4.116,
+"e": 5.365,
+"sub": "He wants eels.",
+"out": 5.362
+},
+{
+"t": 5.312,
+"e": 6.468,
+"sub": "Thousands of them.",
+"out": 7.068
+},
+{
+"t": 7.135,
+"e": 9.94,
+"sub": "It is ten eighty-six, in the wet fens of eastern",
+"out": 9.948
+},
+{
+"t": 9.898,
+"e": 10.462,
+"sub": "England.",
+"out": 10.459
+},
+{
+"t": 10.409,
+"e": 13.469,
+"sub": "The king's clerks are writing down everything he owns,",
+"out": 13.442
+},
+{
+"t": 13.392,
+"e": 16.824,
+"sub": "in a survey people will later call the Domesday Book.",
+"out": 16.856
+},
+{
+"t": 16.806,
+"e": 18.694,
+"sub": "Next to the mills and the fisheries,",
+"out": 18.667
+},
+{
+"t": 18.617,
+"e": 19.913,
+"sub": "they write the rent.",
+"out": 19.886
+},
+{
+"t": 19.836,
+"e": 20.923,
+"sub": "In eels.",
+"out": 21.523
+},
+{
+"t": 21.589,
+"e": 23.628,
+"sub": "Eels are counted in sticks.",
+"out": 23.787
+},
+{
+"t": 23.737,
+"e": 26.031,
+"sub": "A stick is twenty-five eels,",
+"out": 26.028
+},
+{
+"t": 25.978,
+"e": 28.307,
+"sub": "threaded through the gills on a rod.",
+"out": 28.907
+},
+{
+"t": 28.984,
+"e": 32.544,
+"sub": "So all spring you set wicker traps by the mill.",
+"out": 32.703
+},
+{
+"t": 32.653,
+"e": 34.53,
+"sub": "Every morning you pull them up,",
+"out": 34.538
+},
+{
+"t": 34.488,
+"e": 35.807,
+"sub": "heavy and twisting.",
+"out": 36.407
+},
+{
+"t": 36.496,
+"e": 37.479,
+"sub": "Why eels?",
+"out": 37.452
+},
+{
+"t": 37.402,
+"e": 40.056,
+"sub": "Because on fast days, meat is forbidden,",
+"out": 40.029
+},
+{
+"t": 39.979,
+"e": 42.738,
+"sub": "and fast days fill about a third of the year.",
+"out": 42.746
+},
+{
+"t": 42.696,
+"e": 44.073,
+"sub": "Fish is allowed.",
+"out": 44.046
+},
+{
+"t": 43.996,
+"e": 46.395,
+"sub": "And an eel counts as fish.",
+"out": 46.995
+},
+{
+"t": 47.073,
+"e": 48.821,
+"sub": "Your lord is an abbey.",
+"out": 48.818
+},
+{
+"t": 48.768,
+"e": 52.014,
+"sub": "You pay in eels, and the monks eat on Friday.",
+"out": 52.614
+},
+{
+"t": 52.657,
+"e": 54.394,
+"sub": "And if you want more of these,",
+"out": 54.448
+},
+{
+"t": 54.398,
+"e": 56.518,
+"sub": "one ordinary life at a time,",
+"out": 56.677
+},
+{
+"t": 56.627,
+"e": 57.749,
+"sub": "subscribe.",
+"out": 58.349
+}
+]

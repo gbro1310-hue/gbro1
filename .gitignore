@@ -138,3 +138,10 @@ glasses/*.mp4
 glasses/mix.wav
 inn-night/fonts/*.woff2
 glasses/fonts/*.woff2
+eel-rent/out/
+eel-rent/voice.wav
+eel-rent/voice/voice_raw.mp3
+eel-rent/voice/tts_raw.json
+eel-rent/*.mp4
+eel-rent/mix.wav
+eel-rent/fonts/*.woff2
