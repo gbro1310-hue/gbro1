@@ -1,0 +1,446 @@
+[
+{
+"t": 0.9,
+"e": 3.148,
+"sub": "It is April, the year thirteen ninety,",
+"out": 3.121
+},
+{
+"t": 3.071,
+"e": 5.528,
+"sub": "and you are standing in an inn yard in Southwark,",
+"out": 5.501
+},
+{
+"t": 5.451,
+"e": 7.072,
+"sub": "just south of London Bridge,",
+"out": 7.045
+},
+{
+"t": 6.995,
+"e": 9.185,
+"sub": "with a staff in one hand and a bag on",
+"out": 9.193
+},
+{
+"t": 9.143,
+"e": 9.928,
+"sub": "your shoulder.",
+"out": 9.901
+},
+{
+"t": 9.851,
+"e": 12.111,
+"sub": "In four days, you will kneel in front of the",
+"out": 12.119
+},
+{
+"t": 12.069,
+"e": 14.062,
+"sub": "most famous tomb in England.",
+"out": 14.662
+},
+{
+"t": 14.751,
+"e": 17.243,
+"sub": "The tomb belongs to Thomas Becket,",
+"out": 17.216
+},
+{
+"t": 17.166,
+"e": 21.132,
+"sub": "the archbishop murdered in his own cathedral in eleven seventy.",
+"out": 21.129
+},
+{
+"t": 21.079,
+"e": 23.733,
+"sub": "Three years later, the Pope made him a saint.",
+"out": 23.764
+},
+{
+"t": 23.714,
+"e": 26.229,
+"sub": "Ever since, people walk to Canterbury.",
+"out": 26.202
+},
+{
+"t": 26.152,
+"e": 27.181,
+"sub": "Sixty miles.",
+"out": 27.177
+},
+{
+"t": 27.127,
+"e": 27.901,
+"sub": "On foot.",
+"out": 28.501
+},
+{
+"t": 28.579,
+"e": 29.48,
+"sub": "Why walk?",
+"out": 29.453
+},
+{
+"t": 29.403,
+"e": 31.221,
+"sub": "Because you made a promise.",
+"out": 31.229
+},
+{
+"t": 31.179,
+"e": 33.381,
+"sub": "Maybe you were sick, and you got better.",
+"out": 33.377
+},
+{
+"t": 33.327,
+"e": 34.797,
+"sub": "Maybe your child did.",
+"out": 34.805
+},
+{
+"t": 34.755,
+"e": 37.235,
+"sub": "You vowed to thank the saint in person.",
+"out": 37.208
+},
+{
+"t": 37.158,
+"e": 39.116,
+"sub": "A pilgrimage is not a holiday.",
+"out": 39.089
+},
+{
+"t": 39.039,
+"e": 40.161,
+"sub": "It is a debt.",
+"out": 40.761
+},
+{
+"t": 40.804,
+"e": 42.1,
+"sub": "Look at what you carry.",
+"out": 42.073
+},
+{
+"t": 42.023,
+"e": 45.049,
+"sub": "A scrip, a small bag for bread and coins.",
+"out": 45.022
+},
+{
+"t": 44.972,
+"e": 48.079,
+"sub": "A staff, for the mud and for the dogs.",
+"out": 48.052
+},
+{
+"t": 48.002,
+"e": 50.331,
+"sub": "And a hat with a wide brim.",
+"out": 50.339
+},
+{
+"t": 50.289,
+"e": 52.874,
+"sub": "By the end, that hat will be the most important",
+"out": 52.87
+},
+{
+"t": 52.82,
+"e": 53.756,
+"sub": "thing you own.",
+"out": 54.356
+},
+{
+"t": 54.423,
+"e": 55.707,
+"sub": "You walk in a group,",
+"out": 55.68
+},
+{
+"t": 55.63,
+"e": 58.133,
+"sub": "because the road is not safe alone.",
+"out": 58.13
+},
+{
+"t": 58.08,
+"e": 60.479,
+"sub": "A merchant, a nun, a ploughman,",
+"out": 60.475
+},
+{
+"t": 60.425,
+"e": 62.36,
+"sub": "a man who talks too much.",
+"out": 62.414
+},
+{
+"t": 62.364,
+"e": 65.448,
+"sub": "You sleep in inns and in monastery guest halls.",
+"out": 65.444
+},
+{
+"t": 65.394,
+"e": 67.851,
+"sub": "You cover about fifteen miles a day.",
+"out": 68.451
+},
+{
+"t": 68.541,
+"e": 70.591,
+"sub": "On the fourth day, you see it.",
+"out": 70.622
+},
+{
+"t": 70.572,
+"e": 72.309,
+"sub": "The towers of the cathedral,",
+"out": 72.318
+},
+{
+"t": 72.268,
+"e": 74.086,
+"sub": "over the roofs of Canterbury.",
+"out": 74.059
+},
+{
+"t": 74.009,
+"e": 75.432,
+"sub": "People start to sing.",
+"out": 75.429
+},
+{
+"t": 75.379,
+"e": 78.288,
+"sub": "Some take off their shoes and walk the last mile",
+"out": 78.285
+},
+{
+"t": 78.235,
+"e": 79.02,
+"sub": "barefoot.",
+"out": 79.62
+},
+{
+"t": 79.686,
+"e": 81.597,
+"sub": "Inside, there is a queue.",
+"out": 81.687
+},
+{
+"t": 81.637,
+"e": 84.012,
+"sub": "You pass the place where Becket died.",
+"out": 84.02
+},
+{
+"t": 83.97,
+"e": 86.253,
+"sub": "You climb the stone steps on your knees,",
+"out": 86.226
+},
+{
+"t": 86.176,
+"e": 89.248,
+"sub": "and those steps are already worn into hollows by the",
+"out": 89.256
+},
+{
+"t": 89.206,
+"e": 90.641,
+"sub": "knees in front of you.",
+"out": 90.615
+},
+{
+"t": 90.565,
+"e": 93.056,
+"sub": "And then, the shrine itself.",
+"out": 93.215
+},
+{
+"t": 93.165,
+"e": 96.203,
+"sub": "Gold, covered in jewels given by kings.",
+"out": 96.199
+},
+{
+"t": 96.149,
+"e": 98.826,
+"sub": "A monk raises its wooden cover on a rope,",
+"out": 98.8
+},
+{
+"t": 98.75,
+"e": 100.487,
+"sub": "and everyone gasps.",
+"out": 101.087
+},
+{
+"t": 101.13,
+"e": 102.495,
+"sub": "You leave an offering.",
+"out": 102.468
+},
+{
+"t": 102.418,
+"e": 104.097,
+"sub": "A penny, maybe two.",
+"out": 104.094
+},
+{
+"t": 104.044,
+"e": 105.328,
+"sub": "Then you go shopping.",
+"out": 105.928
+},
+{
+"t": 105.971,
+"e": 109.403,
+"sub": "Outside the cathedral, stalls sell souvenirs.",
+"out": 109.492
+},
+{
+"t": 109.442,
+"e": 111.76,
+"sub": "Little badges of tin and lead,",
+"out": 111.919
+},
+{
+"t": 111.869,
+"e": 113.71,
+"sub": "in the shape of Becket's head,",
+"out": 113.753
+},
+{
+"t": 113.703,
+"e": 114.72,
+"sub": "or a bell.",
+"out": 114.96
+},
+{
+"t": 114.91,
+"e": 117.75,
+"sub": "And a tiny flask called an ampulla,",
+"out": 117.758
+},
+{
+"t": 117.708,
+"e": 119.817,
+"sub": "filled with Canterbury water.",
+"out": 119.86
+},
+{
+"t": 119.81,
+"e": 122.661,
+"sub": "The monks say it holds a trace of Becket's blood,",
+"out": 122.657
+},
+{
+"t": 122.607,
+"e": 126.074,
+"sub": "diluted so many times that it will never run out.",
+"out": 126.674
+},
+{
+"t": 126.741,
+"e": 128.547,
+"sub": "You pin the badge to your hat.",
+"out": 128.544
+},
+{
+"t": 128.494,
+"e": 131.148,
+"sub": "Now everyone on the road home knows where you have",
+"out": 131.144
+},
+{
+"t": 131.094,
+"e": 131.543,
+"sub": "been.",
+"out": 131.516
+},
+{
+"t": 131.466,
+"e": 132.669,
+"sub": "That is the point.",
+"out": 133.269
+},
+{
+"t": 133.335,
+"e": 136.117,
+"sub": "Today, people still find these badges in the mud of",
+"out": 136.125
+},
+{
+"t": 136.075,
+"e": 137.743,
+"sub": "the Thames, by the thousand.",
+"out": 137.739
+},
+{
+"t": 137.689,
+"e": 139.902,
+"sub": "Each one belonged to someone like you,",
+"out": 139.875
+},
+{
+"t": 139.825,
+"e": 142.329,
+"sub": "who walked sixty miles, kept a promise,",
+"out": 142.302
+},
+{
+"t": 142.252,
+"e": 143.327,
+"sub": "and came home.",
+"out": 143.927
+},
+{
+"t": 143.97,
+"e": 146.299,
+"sub": "That is what an ordinary life is.",
+"out": 146.307
+},
+{
+"t": 146.257,
+"e": 147.077,
+"sub": "Not small.",
+"out": 147.085
+},
+{
+"t": 147.035,
+"e": 149.701,
+"sub": "Just full of promises that had to be kept on",
+"out": 149.732
+},
+{
+"t": 149.682,
+"e": 150.235,
+"sub": "foot.",
+"out": 150.835
+},
+{
+"t": 150.885,
+"e": 152.575,
+"sub": "And if you want more of these,",
+"out": 152.595
+},
+{
+"t": 152.545,
+"e": 154.607,
+"sub": "one ordinary life at a time,",
+"out": 154.626
+},
+{
+"t": 154.576,
+"e": 157.718,
+"sub": "subscribing is the whole business model of this channel.",
+"out": 158.318
+}
+]

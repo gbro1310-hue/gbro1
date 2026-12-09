@@ -145,3 +145,17 @@ eel-rent/voice/tts_raw.json
 eel-rent/*.mp4
 eel-rent/mix.wav
 eel-rent/fonts/*.woff2
+pilgrim/out/
+pilgrim/voice.wav
+pilgrim/voice/voice_raw.mp3
+pilgrim/voice/tts_raw.json
+pilgrim/*.mp4
+pilgrim/mix.wav
+pilgrim/fonts/*.woff2
+football/out/
+football/voice.wav
+football/voice/voice_raw.mp3
+football/voice/tts_raw.json
+football/*.mp4
+football/mix.wav
+football/fonts/*.woff2

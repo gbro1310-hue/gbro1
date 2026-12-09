@@ -1,0 +1,182 @@
+[
+{
+"t": 0.9,
+"e": 3.624,
+"sub": "It is Sunday afternoon, and you have a ball.",
+"out": 3.597
+},
+{
+"t": 3.547,
+"e": 5.946,
+"sub": "And your king has just made it illegal.",
+"out": 6.546
+},
+{
+"t": 6.589,
+"e": 8.86,
+"sub": "It is the year thirteen sixty-three.",
+"out": 8.856
+},
+{
+"t": 8.806,
+"e": 11.716,
+"sub": "King Edward the Third sends a letter to every sheriff",
+"out": 11.724
+},
+{
+"t": 11.674,
+"e": 12.331,
+"sub": "in England.",
+"out": 12.339
+},
+{
+"t": 12.289,
+"e": 14.456,
+"sub": "On feast days, when work stops,",
+"out": 14.464
+},
+{
+"t": 14.414,
+"e": 18.218,
+"sub": "every able-bodied man must practise with the bow and arrow.",
+"out": 18.818
+},
+{
+"t": 18.884,
+"e": 21.039,
+"sub": "And the games you love are banned.",
+"out": 21.035
+},
+{
+"t": 20.985,
+"e": 21.747,
+"sub": "Football.",
+"out": 21.743
+},
+{
+"t": 21.693,
+"e": 22.502,
+"sub": "Handball.",
+"out": 22.475
+},
+{
+"t": 22.425,
+"e": 23.546,
+"sub": "Throwing stones.",
+"out": 23.555
+},
+{
+"t": 23.505,
+"e": 24.835,
+"sub": "Even cockfighting.",
+"out": 24.832
+},
+{
+"t": 24.782,
+"e": 26.577,
+"sub": "The punishment is prison.",
+"out": 27.177
+},
+{
+"t": 27.255,
+"e": 27.889,
+"sub": "Why?",
+"out": 28.082
+},
+{
+"t": 28.032,
+"e": 30.965,
+"sub": "Because England's armies win with archers.",
+"out": 31.124
+},
+{
+"t": 31.074,
+"e": 33.786,
+"sub": "And a longbow is not a skill you pick up",
+"out": 33.829
+},
+{
+"t": 33.779,
+"e": 34.506,
+"sub": "in a week.",
+"out": 34.479
+},
+{
+"t": 34.429,
+"e": 37.548,
+"sub": "It takes years of pulling a bow almost as tall",
+"out": 37.567
+},
+{
+"t": 37.517,
+"e": 38.128,
+"sub": "as you.",
+"out": 38.728
+},
+{
+"t": 38.771,
+"e": 41.356,
+"sub": "So after church, you walk to the butts,",
+"out": 41.375
+},
+{
+"t": 41.325,
+"e": 43.655,
+"sub": "two mounds of earth at the edge of the village,",
+"out": 43.628
+},
+{
+"t": 43.578,
+"e": 44.699,
+"sub": "and you shoot.",
+"out": 44.719
+},
+{
+"t": 44.669,
+"e": 45.384,
+"sub": "Again.",
+"out": 45.358
+},
+{
+"t": 45.308,
+"e": 46.244,
+"sub": "And again.",
+"out": 46.252
+},
+{
+"t": 46.202,
+"e": 47.591,
+"sub": "Your fingers bleed.",
+"out": 48.191
+},
+{
+"t": 48.257,
+"e": 50.482,
+"sub": "The ball stays in the barn.",
+"out": 50.478
+},
+{
+"t": 50.428,
+"e": 53.175,
+"sub": "Until the sheriff's man goes home.",
+"out": 53.775
+},
+{
+"t": 53.853,
+"e": 55.787,
+"sub": "And if you want more of these,",
+"out": 55.819
+},
+{
+"t": 55.769,
+"e": 58.075,
+"sub": "one ordinary life at a time,",
+"out": 58.268
+},
+{
+"t": 58.218,
+"e": 59.607,
+"sub": "subscribe.",
+"out": 60.207
+}
+]
