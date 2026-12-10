@@ -159,3 +159,9 @@ football/voice/tts_raw.json
 football/*.mp4
 football/mix.wav
 football/fonts/*.woff2
+tooth/out/
+tooth/voice.wav
+tooth/voice/voice_raw.mp3
+tooth/voice/tts_raw.json
+tooth/*.mp4
+tooth/fonts/*.woff2

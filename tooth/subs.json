@@ -1,0 +1,176 @@
+[
+{
+"t": 0.9,
+"e": 2.509,
+"sub": "There is a worm in your tooth.",
+"out": 2.483
+},
+{
+"t": 2.433,
+"e": 3.705,
+"sub": "Everyone knows that.",
+"out": 4.305
+},
+{
+"t": 4.348,
+"e": 6.399,
+"sub": "It is the year thirteen sixty,",
+"out": 6.372
+},
+{
+"t": 6.322,
+"e": 9.382,
+"sub": "in England, and your jaw has hurt for a week.",
+"out": 9.379
+},
+{
+"t": 9.329,
+"e": 11.298,
+"sub": "Doctors call it the tooth-worm.",
+"out": 11.271
+},
+{
+"t": 11.221,
+"e": 13.179,
+"sub": "It eats the tooth from inside.",
+"out": 13.779
+},
+{
+"t": 13.845,
+"e": 14.99,
+"sub": "First, the cure.",
+"out": 15.079
+},
+{
+"t": 15.029,
+"e": 16.836,
+"sub": "You heat the seeds of henbane,",
+"out": 16.833
+},
+{
+"t": 16.783,
+"e": 20.552,
+"sub": "a poisonous plant, and breathe the smoke into your mouth.",
+"out": 20.525
+},
+{
+"t": 20.475,
+"e": 22.061,
+"sub": "The seeds crack open.",
+"out": 22.034
+},
+{
+"t": 21.984,
+"e": 24.406,
+"sub": "Tiny curled white bits fall out.",
+"out": 24.426
+},
+{
+"t": 24.376,
+"e": 25.997,
+"sub": "Proof, everyone says.",
+"out": 25.993
+},
+{
+"t": 25.943,
+"e": 27.378,
+"sub": "The worms are leaving.",
+"out": 27.978
+},
+{
+"t": 28.068,
+"e": 30.141,
+"sub": "The pain does not leave.",
+"out": 30.741
+},
+{
+"t": 30.784,
+"e": 33.95,
+"sub": "So on market day, you go to the tooth-drawer.",
+"out": 34.004
+},
+{
+"t": 33.954,
+"e": 36.109,
+"sub": "You know him by his necklace.",
+"out": 36.106
+},
+{
+"t": 36.056,
+"e": 38.547,
+"sub": "It is made of other people's teeth.",
+"out": 39.147
+},
+{
+"t": 39.237,
+"e": 40.451,
+"sub": "There is no room.",
+"out": 40.61
+},
+{
+"t": 40.56,
+"e": 42.739,
+"sub": "There is a stool, in the square.",
+"out": 42.84
+},
+{
+"t": 42.79,
+"e": 43.969,
+"sub": "You sit down.",
+"out": 44.059
+},
+{
+"t": 44.009,
+"e": 45.513,
+"sub": "A crowd gathers.",
+"out": 45.754
+},
+{
+"t": 45.704,
+"e": 48.416,
+"sub": "This is the best show of the week.",
+"out": 49.016
+},
+{
+"t": 49.105,
+"e": 51.109,
+"sub": "There is nothing for the pain.",
+"out": 51.233
+},
+{
+"t": 51.183,
+"e": 54.999,
+"sub": "There are iron pliers, and his hand on your head.",
+"out": 55.599
+},
+{
+"t": 55.649,
+"e": 56.678,
+"sub": "One pull.",
+"out": 57.278
+},
+{
+"t": 57.344,
+"e": 59.105,
+"sub": "And the crowd claps.",
+"out": 59.705
+},
+{
+"t": 59.794,
+"e": 61.485,
+"sub": "And if you want more of these,",
+"out": 61.481
+},
+{
+"t": 61.431,
+"e": 63.679,
+"sub": "one ordinary life at a time,",
+"out": 63.838
+},
+{
+"t": 63.788,
+"e": 65.072,
+"sub": "subscribe.",
+"out": 65.672
+}
+]
