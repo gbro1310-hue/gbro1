@@ -39,7 +39,8 @@ CH.add(boxM(5, 15, 5, st, 0, 0, -9)); const sp = new THREE.Mesh(new THREE.ConeGe
 for (const x of [-3.6, 3.6]) { const wnd = boxM(1, 2.4, .1, M(null, '#2a3040'), x, 2.6, 9.02); CH.add(wnd); }
 // the door: a dark arch with two oak leaves that swing open
 const DZ = -10.98; const arch = new THREE.Mesh(new THREE.CircleGeometry(1.2, 24, 0, Math.PI), M(null, '#1a1410')); arch.position.set(0, 3.2, DZ); scene.add(arch);
-const doorHole = boxM(2.4, 2.6, .05, M(null, '#100c0a'), 0, .6, DZ); scene.add(doorHole);
+const holeMat = new THREE.MeshStandardMaterial({ color: '#100c0a', emissive: '#000000' }); const doorHole = boxM(2.4, 2.6, .05, holeMat, 0, .6, DZ); scene.add(doorHole);
+const glowC = [0, 1, 2, 3, 4, 5].map(i => { const c = new THREE.Mesh(new THREE.SphereGeometry(.03, 8, 6), new THREE.MeshBasicMaterial({ color: '#ffd080' })); c.position.set(-.9 + i * .36, 1.3 + (i % 2) * .3, DZ + .03); scene.add(c); return c; });
 const leaves = [-1, 1].map(s => { const pv = new THREE.Group(); pv.position.set(s * 1.2, .6, DZ + .05); scene.add(pv); const lf = boxM(1.2, 2.6, .1, M('planks', '#5a3a20', { rep: [1, 2] }), -s * .6, 0, 0); pv.add(lf); const ring = new THREE.Mesh(new THREE.TorusGeometry(.08, .015, 6, 16), M(null, '#2a2420', { metal: .6 })); ring.position.set(-s * 1.0, 1.3, .07); pv.add(ring); return pv; });
 for (const s of [-1, 1]) scene.add(boxM(.5, 3.6, .5, stD, s * 1.55, .6, DZ + .2));
 const insideL = new THREE.PointLight('#ffb060', 0, 8, 1.4); insideL.position.set(0, 2, DZ - 3); scene.add(insideL);
@@ -92,9 +93,9 @@ const CAMS = {
   nobody: { p: tr([[15.5, [0, 3.8, 1.5]], [22.1, [0, 2.8, -3.2]]]), l: tr([[15.5, [0, 1.6, -9.6]], [22.1, [0, 1.8, -10.3]]]) },
   vows: { p: tr([[22.1, [.6, 2.1, -5.9]], [28.8, [.4, 2.05, -6.9]]]), l: tr([[22.1, [0, 1.95, -10.5]], [28.8, [0, 2.0, -10.5]]]) },
   book: { p: tr([[28.8, [.35, 2.25, -9.75]], [37.9, [.2, 2.15, -9.9]]]), l: tr([[28.8, [0, 1.62, -10.38]], [37.9, [0, 1.62, -10.38]]]) },
-  inside: { p: tr([[37.9, [.3, 2.3, -5.2]], [42.5, [.1, 2.1, -7.6]]]), l: tr([[37.9, [0, 1.8, -11]], [42.5, [0, 1.7, -12]]]) },
+  inside: { p: tr([[37.9, [1.2, 2.4, -4.6]], [42.5, [.6, 2.2, -6.0]]]), l: tr([[37.9, [0, 1.8, -11]], [42.5, [0, 1.8, -11]]]) },
   ale: { p: tr([[42.5, [45.0, 2.6, 3.8]], [51.0, [44.0, 2.2, 3.0]]]), l: tr([[42.5, [40.4, .9, 0]], [51.0, [41.0, .95, 0]]]) },
-  chaucer: { p: tr([[51.0, [.9, 2.3, -4.6]], [57.4, [.4, 2.1, -5.8]]]), l: tr([[51.0, [0, 1.6, -10.2]], [57.4, [0, 1.6, -10.2]]]) },
+  chaucer: { p: tr([[51.0, [.9, 2.4, -3.6]], [57.4, [.4, 2.2, -4.6]]]), l: tr([[51.0, [0, 1.6, -10.2]], [57.4, [0, 1.6, -10.2]]]) },
   end: { p: tr([[57.4, [2.0, 2.4, -6.0]], [DUR, [6, 13, 6]]]), l: tr([[57.4, [0, 1.8, -10.4]], [DUR, [0, 2, -10]]]) },
 };
 function update(t, s) {
@@ -102,13 +103,13 @@ function update(t, s) {
   sun.target.position.set(camera.position.x, 0, camera.position.z - 6); sun.position.set(camera.position.x + 18, 30, camera.position.z + 26);
   const atChurch = id !== 'ale';
   // the door opens for the mass
-  const op = id === 'inside' ? ss(seg(t, 38.0, 39.6)) : id === 'end' ? 1 : 0; leaves[0].rotation.y = -op * 1.7; leaves[1].rotation.y = op * 1.7; insideL.intensity = op * 6 * flick(t, 2);
+  const op = id === 'inside' ? ss(seg(t, 38.0, 39.6)) : id === 'end' ? 1 : 0; leaves[0].rotation.y = -op * 1.7; leaves[1].rotation.y = op * 1.7; insideL.intensity = op * 6 * flick(t, 2); holeMat.emissive.set('#6a3a14').multiplyScalar(op * .5 * flick(t, 3)); glowC.forEach(c => c.visible = op > .3);
   // couple and priest at the door
   const couple = ['open', 'nobody', 'vows', 'book', 'inside', 'end'].includes(id) || (id === 'banns');
   groom.visible = brideP.visible = couple; priest.visible = atChurch && id !== 'inside' && id !== 'chaucer'; lect.visible = atChurch && id !== 'chaucer' && id !== 'inside';
   if (id === 'banns') { groom.position.set(-1.4, 0, -5.4); groom.rotation.y = Math.PI; brideP.position.set(1.0, 0, -5.6); brideP.rotation.y = Math.PI; groom.userData.pose(t, {}); brideP.userData.pose(t, { look: .2 }); }
   else if (id === 'nobody') { const u = ss(seg(t, 16.6, 20.6)); const z = lerp(-6.2, -10.35, u), y = .6 * ss(seg(z, -8.5, -10.0)); groom.position.set(-.45, y, z); brideP.position.set(.45, y, z); groom.rotation.y = brideP.rotation.y = Math.PI; const w = u > 0 && u < 1 ? t * 6 : null; groom.userData.pose(t, { walk: w }); brideP.userData.pose(t, { walk: w == null ? null : w + 1 }); }
-  else if (id === 'inside') { const u = ss(seg(t, 39.2, 42.4)); groom.position.set(-.45, .6, -10.35 - u * 3); brideP.position.set(.45, .6, -10.35 - u * 3); groom.rotation.y = brideP.rotation.y = Math.PI; const w = u > 0 && u < 1 ? t * 6 : null; groom.userData.pose(t, { walk: w }); brideP.userData.pose(t, { walk: w == null ? null : w + 1 }); }
+  else if (id === 'inside') { const u = ss(seg(t, 39.2, 42.4)); groom.position.set(-.45, .6, -9.6 - u * 1.1); brideP.position.set(.45, .6, -9.6 - u * 1.1); groom.rotation.y = brideP.rotation.y = Math.PI; const w = u > 0 && u < 1 ? t * 6 : null; groom.userData.pose(t, { walk: w }); brideP.userData.pose(t, { walk: w == null ? null : w + 1 }); }
   else { groom.position.set(-.5, .6, -10.0); groom.rotation.y = Math.PI / 2; brideP.position.set(.5, .6, -10.0); brideP.rotation.y = -Math.PI / 2;
     groom.userData.pose(t, { nod: id === 'vows' && t > T.yes - .2 && t < T.yes + .6 ? .25 : 0 }); brideP.userData.pose(t, { nod: id === 'vows' && t > T.yes + .2 && t < T.yes + 1 ? .25 : 0, look: .1 * Math.sin(t * .5) }); }
   if (id === 'end') { groom.position.set(-.45, .6, -9.9); brideP.position.set(.45, .6, -9.9); groom.rotation.y = brideP.rotation.y = 0; groom.userData.pose(t, { arm: 'wave' }); brideP.userData.pose(t, {}); }
