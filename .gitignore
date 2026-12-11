@@ -165,3 +165,9 @@ tooth/voice/voice_raw.mp3
 tooth/voice/tts_raw.json
 tooth/*.mp4
 tooth/fonts/*.woff2
+wedding/out/
+wedding/voice.wav
+wedding/voice/voice_raw.mp3
+wedding/voice/tts_raw.json
+wedding/*.mp4
+wedding/fonts/*.woff2

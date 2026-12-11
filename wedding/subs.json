@@ -1,0 +1,164 @@
+[
+{
+"t": 0.9,
+"e": 2.358,
+"sub": "You get married outside.",
+"out": 2.332
+},
+{
+"t": 2.282,
+"e": 4.228,
+"sub": "At the church door, in front of everyone.",
+"out": 4.828
+},
+{
+"t": 4.894,
+"e": 8.073,
+"sub": "It is England, the year thirteen ninety.",
+"out": 8.363
+},
+{
+"t": 8.313,
+"e": 11.13,
+"sub": "Your banns were read in church three Sundays in a",
+"out": 11.149
+},
+{
+"t": 11.099,
+"e": 13.916,
+"sub": "row, so anyone who knew a reason to stop this",
+"out": 13.936
+},
+{
+"t": 13.886,
+"e": 15.158,
+"sub": "had time to say it.",
+"out": 15.758
+},
+{
+"t": 15.824,
+"e": 16.923,
+"sub": "Nobody did.",
+"out": 17.012
+},
+{
+"t": 16.962,
+"e": 19.698,
+"sub": "So here you are, on the church steps,",
+"out": 19.717
+},
+{
+"t": 19.667,
+"e": 21.683,
+"sub": "with the whole village watching.",
+"out": 22.283
+},
+{
+"t": 22.349,
+"e": 24.713,
+"sub": "The priest asks if you both agree.",
+"out": 25.046
+},
+{
+"t": 24.996,
+"e": 26.338,
+"sub": "You say yes.",
+"out": 26.579
+},
+{
+"t": 26.529,
+"e": 28.486,
+"sub": "That is the part that counts.",
+"out": 29.086
+},
+{
+"t": 29.136,
+"e": 30.897,
+"sub": "You put a ring on her finger.",
+"out": 31.09
+},
+{
+"t": 31.04,
+"e": 33.613,
+"sub": "Then you lay coins on the priest's book.",
+"out": 33.772
+},
+{
+"t": 33.722,
+"e": 35.273,
+"sub": "A token of her dower:",
+"out": 35.27
+},
+{
+"t": 35.22,
+"e": 37.619,
+"sub": "what she keeps if you die first.",
+"out": 38.219
+},
+{
+"t": 38.262,
+"e": 40.614,
+"sub": "Only now do you go inside,",
+"out": 40.738
+},
+{
+"t": 40.688,
+"e": 42.019,
+"sub": "for the mass.",
+"out": 42.619
+},
+{
+"t": 42.697,
+"e": 44.794,
+"sub": "And afterwards, the bride-ale.",
+"out": 44.802
+},
+{
+"t": 44.752,
+"e": 46.489,
+"sub": "Her family brewed the ale,",
+"out": 46.462
+},
+{
+"t": 46.412,
+"e": 48.289,
+"sub": "and the guests pay to drink it.",
+"out": 48.482
+},
+{
+"t": 48.432,
+"e": 50.738,
+"sub": "Your wedding is also a fundraiser.",
+"out": 51.338
+},
+{
+"t": 51.388,
+"e": 55.075,
+"sub": "In Chaucer, one famous wife boasts of five husbands.",
+"out": 55.107
+},
+{
+"t": 55.057,
+"e": 56.944,
+"sub": "All married at the church door.",
+"out": 57.544
+},
+{
+"t": 57.622,
+"e": 59.464,
+"sub": "And if you want more of these,",
+"out": 59.484
+},
+{
+"t": 59.434,
+"e": 61.53,
+"sub": "one ordinary life at a time,",
+"out": 61.538
+},
+{
+"t": 61.488,
+"e": 62.54,
+"sub": "subscribe.",
+"out": 63.14
+}
+]
